@@ -6,7 +6,7 @@ Leafy Tech is a fictional IT reseller. Vendors use Microsoft's sample brand name
 Wingtip, Litware, Proseware, Adatum). No real company, customer or price appears here.
 
 The random seed is fixed, so every run produces the same data and the expected answers in
-stage/prompts.txt stay true. The Willow Bend Health records are written by hand because the
+stage/prompts.md stay true. The Willow Bend Health records are written by hand because the
 demo's math depends on them.
 """
 

@@ -1,0 +1,2867 @@
+[
+ {
+  "call_id": "NL-2026-09286",
+  "member_id": "LH-1009436",
+  "member_name": "Guadalupe Owens",
+  "age": 31,
+  "called_at": {
+   "$date": "2026-11-09T11:26:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"My surgical incision from last week is red around the edges and a little warm.\" Reviewed warning signs with the caller.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09369",
+  "member_id": "LH-1004857",
+  "member_name": "George Escobar",
+  "age": 71,
+  "called_at": {
+   "$date": "2026-11-09T14:50:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My three-year-old has had a fever of 101 since this afternoon and is fussy but drinking.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09092",
+  "member_id": "LH-1008042",
+  "member_name": "John Kim",
+  "age": 41,
+  "called_at": {
+   "$date": "2026-11-09T16:39:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"I tripped over the dog and landed on my hip, it's sore but I can walk.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09340",
+  "member_id": "LH-1008778",
+  "member_name": "Carol Hayes",
+  "age": 58,
+  "called_at": {
+   "$date": "2026-11-09T17:51:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've been throwing up since last night and can't keep water down.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09255",
+  "member_id": "LH-1011275",
+  "member_name": "Steven Cordova",
+  "age": 66,
+  "called_at": {
+   "$date": "2026-11-09T18:05:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My allergy medicine isn't working and I'm congested all day.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09241",
+  "member_id": "LH-1004308",
+  "member_name": "Ashley Russell",
+  "age": 29,
+  "called_at": {
+   "$date": "2026-11-09T21:58:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Reviewed warning signs with the caller.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09178",
+  "member_id": "LH-1011759",
+  "member_name": "Mark Cordova",
+  "age": 57,
+  "called_at": {
+   "$date": "2026-11-10T09:19:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09208",
+  "member_id": "LH-1006187",
+  "member_name": "Kenneth Navarro",
+  "age": 49,
+  "called_at": {
+   "$date": "2026-11-10T10:42:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"The room spins when I turn my head to the left.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20294"
+ },
+ {
+  "call_id": "NL-2026-09101",
+  "member_id": "LH-1006516",
+  "member_name": "Kevin Campbell",
+  "age": 81,
+  "called_at": {
+   "$date": "2026-11-10T11:25:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"My surgical incision from last week is red around the edges and a little warm.\" Caller agreed with the plan.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09269",
+  "member_id": "LH-1009684",
+  "member_name": "Mary Mensah",
+  "age": 71,
+  "called_at": {
+   "$date": "2026-11-10T12:27:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Chest pain",
+  "summary": "Member says: \"I'm having chest pain that started while I was mowing the lawn.\" Advice given per protocol.",
+  "disposition": "Go to the emergency department now",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09097",
+  "member_id": "LH-1005326",
+  "member_name": "Michael Nakamura",
+  "age": 57,
+  "called_at": {
+   "$date": "2026-11-10T13:20:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09200",
+  "member_id": "LH-1005145",
+  "member_name": "Brian Quinn",
+  "age": 65,
+  "called_at": {
+   "$date": "2026-11-10T15:17:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My sugar was 310 this morning and I don't know whether to take extra insulin.\" Caller agreed with the plan.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09098",
+  "member_id": "LH-1002490",
+  "member_name": "Matthew Mensah",
+  "age": 66,
+  "called_at": {
+   "$date": "2026-11-10T16:06:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"I have burning when I urinate and some pressure low in my belly.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09374",
+  "member_id": "LH-1002922",
+  "member_name": "Margaret Fuentes",
+  "age": 78,
+  "called_at": {
+   "$date": "2026-11-10T21:56:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I've got the flu I think, fever and aches since yesterday.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09134",
+  "member_id": "LH-1008664",
+  "member_name": "David Nakamura",
+  "age": 38,
+  "called_at": {
+   "$date": "2026-11-11T07:26:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My toddler woke up hot, 102 under the arm, and pulling at her ear.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09186",
+  "member_id": "LH-1000200",
+  "member_name": "Michelle Navarro",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-11-11T07:53:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"I cut my hand slicing vegetables, it's deep and still bleeding through the bandage.\" Advice given per protocol.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09171",
+  "member_id": "LH-1007633",
+  "member_name": "Deborah Underwood",
+  "age": 92,
+  "called_at": {
+   "$date": "2026-11-11T08:37:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My toddler woke up hot, 102 under the arm, and pulling at her ear.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09260",
+  "member_id": "LH-1013853",
+  "member_name": "Jessica Turner",
+  "age": 38,
+  "called_at": {
+   "$date": "2026-11-11T13:26:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"It burns when I go to the bathroom and I'm going every twenty minutes.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09236",
+  "member_id": "LH-1009623",
+  "member_name": "Donna Fuentes",
+  "age": 69,
+  "called_at": {
+   "$date": "2026-11-11T20:11:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"I tripped over the dog and landed on my hip, it's sore but I can walk.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09137",
+  "member_id": "LH-1000318",
+  "member_name": "Karen Chen",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-11-11T21:51:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09215",
+  "member_id": "LH-1008934",
+  "member_name": "Kwame Zimmerman",
+  "age": 90,
+  "called_at": {
+   "$date": "2026-11-12T10:57:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"My inhaler refill was denied at the pharmacy and I have two puffs left.\" Advice given per protocol.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09065",
+  "member_id": "LH-1003371",
+  "member_name": "Ronald Turner",
+  "age": 78,
+  "called_at": {
+   "$date": "2026-11-12T13:16:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"I ran out of my blood pressure pills and the pharmacy says they need a new prescription.\" Caller agreed with the plan.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09107",
+  "member_id": "LH-1001240",
+  "member_name": "Edward Nguyen",
+  "age": 65,
+  "called_at": {
+   "$date": "2026-11-12T14:16:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"I've had a cough and runny nose for four days, no fever.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09094",
+  "member_id": "LH-1013108",
+  "member_name": "Susan Sanders",
+  "age": 49,
+  "called_at": {
+   "$date": "2026-11-12T15:55:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09332",
+  "member_id": "LH-1000698",
+  "member_name": "Karen Sanders",
+  "age": 43,
+  "called_at": {
+   "$date": "2026-11-12T17:25:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09279",
+  "member_id": "LH-1010276",
+  "member_name": "Amara Jenkins",
+  "age": 56,
+  "called_at": {
+   "$date": "2026-11-12T17:46:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"The room spins when I turn my head to the left.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09252",
+  "member_id": "LH-1008529",
+  "member_name": "Andrew Okafor",
+  "age": 80,
+  "called_at": {
+   "$date": "2026-11-12T19:09:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"I've had a cough and runny nose for four days, no fever.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09316",
+  "member_id": "LH-1009818",
+  "member_name": "Elizabeth Pacheco",
+  "age": 89,
+  "called_at": {
+   "$date": "2026-11-12T19:18:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09234",
+  "member_id": "LH-1012196",
+  "member_name": "Ashley Ellis",
+  "age": 77,
+  "called_at": {
+   "$date": "2026-11-12T23:41:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've been throwing up since last night and can't keep water down.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09093",
+  "member_id": "LH-1003680",
+  "member_name": "Mei Quinn",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-11-13T09:00:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09361",
+  "member_id": "LH-1005752",
+  "member_name": "Karen Haddad",
+  "age": 45,
+  "called_at": {
+   "$date": "2026-11-13T14:10:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09204",
+  "member_id": "LH-1005383",
+  "member_name": "Paul Singh",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-11-13T15:17:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Chest pain",
+  "summary": "Member says: \"I've had a tight pressure in my chest for twenty minutes and my left arm feels heavy.\" Caller agreed with the plan.",
+  "disposition": "Go to the emergency department now",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09019",
+  "member_id": "LH-1009964",
+  "member_name": "James Chen",
+  "age": 72,
+  "called_at": {
+   "$date": "2026-11-13T22:14:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Knee swelling",
+  "summary": "Member says: \"My knee swelled up after my long run yesterday and it's stiff this morning.\" Advised rest, ice and an anti-inflammatory, and a primary care visit if swelling persists a week.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09302",
+  "member_id": "LH-1006141",
+  "member_name": "Barbara Hayes",
+  "age": 67,
+  "called_at": {
+   "$date": "2026-11-14T08:14:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I woke up with body aches, chills and a fever of 101.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09327",
+  "member_id": "LH-1002635",
+  "member_name": "Sandra Lozano",
+  "age": 51,
+  "called_at": {
+   "$date": "2026-11-14T08:27:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My seasonal allergies are terrible, sneezing and itchy eyes, what can I take?\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09051",
+  "member_id": "LH-1005381",
+  "member_name": "Omar Jenkins",
+  "age": 40,
+  "called_at": {
+   "$date": "2026-11-14T09:48:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"The room spins when I turn my head to the left.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09132",
+  "member_id": "LH-1000503",
+  "member_name": "Omar Medina",
+  "age": 67,
+  "called_at": {
+   "$date": "2026-11-15T10:55:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"I got a bill from the hospital and I'm not sure if I should pay it.\" Advice given per protocol.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09277",
+  "member_id": "LH-1005756",
+  "member_name": "Dorothy Underwood",
+  "age": 73,
+  "called_at": {
+   "$date": "2026-11-15T17:48:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"Do I need a referral to see a dermatologist?\" Caller agreed with the plan.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09159",
+  "member_id": "LH-1000269",
+  "member_name": "Donna Ellis",
+  "age": 84,
+  "called_at": {
+   "$date": "2026-11-15T21:28:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My three-year-old has had a fever of 101 since this afternoon and is fussy but drinking.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09305",
+  "member_id": "LH-1012964",
+  "member_name": "Carol Chen",
+  "age": 29,
+  "called_at": {
+   "$date": "2026-11-16T19:29:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I've got the flu I think, fever and aches since yesterday.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09207",
+  "member_id": "LH-1012132",
+  "member_name": "Joshua Turner",
+  "age": 23,
+  "called_at": {
+   "$date": "2026-11-16T20:13:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"I got a bill from the hospital and I'm not sure if I should pay it.\" Caller agreed with the plan.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09211",
+  "member_id": "LH-1011097",
+  "member_name": "Raj Trujillo",
+  "age": 89,
+  "called_at": {
+   "$date": "2026-11-17T08:27:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I woke up with body aches, chills and a fever of 101.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09274",
+  "member_id": "LH-1005594",
+  "member_name": "Jennifer Haddad",
+  "age": 69,
+  "called_at": {
+   "$date": "2026-11-17T08:59:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"I have burning when I urinate and some pressure low in my belly.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09130",
+  "member_id": "LH-1003148",
+  "member_name": "Luis Jimenez",
+  "age": 87,
+  "called_at": {
+   "$date": "2026-11-17T10:22:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I woke up with body aches, chills and a fever of 101.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09358",
+  "member_id": "LH-1008973",
+  "member_name": "Karen Keller",
+  "age": 64,
+  "called_at": {
+   "$date": "2026-11-17T12:06:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My blood pressure was 90 over 55 this morning and I felt dizzy standing up.\" Advice given per protocol.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09139",
+  "member_id": "LH-1001796",
+  "member_name": "Matthew Alvarado",
+  "age": 65,
+  "called_at": {
+   "$date": "2026-11-17T16:22:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've had an upset stomach and diarrhea since the barbecue yesterday.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09075",
+  "member_id": "LH-1004844",
+  "member_name": "Robert Dawson",
+  "age": 78,
+  "called_at": {
+   "$date": "2026-11-17T17:02:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've had an upset stomach and diarrhea since the barbecue yesterday.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09090",
+  "member_id": "LH-1001807",
+  "member_name": "Rosa Nakamura",
+  "age": 77,
+  "called_at": {
+   "$date": "2026-11-17T19:23:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Reviewed warning signs with the caller.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09077",
+  "member_id": "LH-1011019",
+  "member_name": "Amanda Lozano",
+  "age": 72,
+  "called_at": {
+   "$date": "2026-11-17T19:36:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've been throwing up since last night and can't keep water down.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09322",
+  "member_id": "LH-1004748",
+  "member_name": "Susan Dawson",
+  "age": 56,
+  "called_at": {
+   "$date": "2026-11-18T09:30:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"I've had a cough and runny nose for four days, no fever.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20031"
+ },
+ {
+  "call_id": "NL-2026-09158",
+  "member_id": "LH-1007189",
+  "member_name": "Fatima Lawson",
+  "age": 22,
+  "called_at": {
+   "$date": "2026-11-18T12:36:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09309",
+  "member_id": "LH-1009656",
+  "member_name": "Sarah Singh",
+  "age": 52,
+  "called_at": {
+   "$date": "2026-11-18T13:07:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My three-year-old has had a fever of 101 since this afternoon and is fussy but drinking.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09368",
+  "member_id": "LH-1010343",
+  "member_name": "Wei Jimenez",
+  "age": 25,
+  "called_at": {
+   "$date": "2026-11-18T14:51:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"I got a bill from the hospital and I'm not sure if I should pay it.\" Reviewed warning signs with the caller.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09343",
+  "member_id": "LH-1010286",
+  "member_name": "Robert Mitchell",
+  "age": 92,
+  "called_at": {
+   "$date": "2026-11-19T07:42:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I get these migraines and this one won't quit, I've taken my usual medicine twice.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09164",
+  "member_id": "LH-1009906",
+  "member_name": "Thomas Mensah",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-11-19T17:13:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09214",
+  "member_id": "LH-1000688",
+  "member_name": "Mary Underwood",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-11-19T18:10:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Ear pain",
+  "summary": "Member says: \"My son says his ear hurts and he had a cold last week.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09213",
+  "member_id": "LH-1001853",
+  "member_name": "Michael Ibarra",
+  "age": 47,
+  "called_at": {
+   "$date": "2026-11-19T19:17:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My glucose has been in the 60s before breakfast all week.\" Caller agreed with the plan.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09192",
+  "member_id": "LH-1007574",
+  "member_name": "Elizabeth Valdez",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-11-19T21:55:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09203",
+  "member_id": "LH-1012648",
+  "member_name": "Steven Ochoa",
+  "age": 90,
+  "called_at": {
+   "$date": "2026-11-20T09:35:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My home monitor says 168 over 98 and I feel fine, should I worry?\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09271",
+  "member_id": "LH-1002704",
+  "member_name": "Joshua Nolan",
+  "age": 24,
+  "called_at": {
+   "$date": "2026-11-20T10:43:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My seasonal allergies are terrible, sneezing and itchy eyes, what can I take?\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09070",
+  "member_id": "LH-1007049",
+  "member_name": "Ramon Sanders",
+  "age": 62,
+  "called_at": {
+   "$date": "2026-11-20T17:14:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My glucose has been in the 60s before breakfast all week.\" Caller agreed with the plan.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20269"
+ },
+ {
+  "call_id": "NL-2026-09072",
+  "member_id": "LH-1011230",
+  "member_name": "Lisa Mensah",
+  "age": 24,
+  "called_at": {
+   "$date": "2026-11-20T17:41:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"I ran out of my blood pressure pills and the pharmacy says they need a new prescription.\" Advice given per protocol.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09229",
+  "member_id": "LH-1013208",
+  "member_name": "Omar Ellis",
+  "age": 57,
+  "called_at": {
+   "$date": "2026-11-20T18:27:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My glucose has been in the 60s before breakfast all week.\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09342",
+  "member_id": "LH-1001326",
+  "member_name": "Ngozi Vaughn",
+  "age": 66,
+  "called_at": {
+   "$date": "2026-11-20T20:05:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09124",
+  "member_id": "LH-1007450",
+  "member_name": "Ronald Parker",
+  "age": 76,
+  "called_at": {
+   "$date": "2026-11-20T21:05:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've been throwing up since last night and can't keep water down.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09310",
+  "member_id": "LH-1009223",
+  "member_name": "Elizabeth Quinn",
+  "age": 32,
+  "called_at": {
+   "$date": "2026-11-20T22:07:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09378",
+  "member_id": "LH-1004857",
+  "member_name": "George Escobar",
+  "age": 71,
+  "called_at": {
+   "$date": "2026-11-21T08:31:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My blood pressure was 90 over 55 this morning and I felt dizzy standing up.\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09375",
+  "member_id": "LH-1011471",
+  "member_name": "Priya Gallegos",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-11-21T15:16:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've had an upset stomach and diarrhea since the barbecue yesterday.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09353",
+  "member_id": "LH-1009306",
+  "member_name": "Luis Okafor",
+  "age": 53,
+  "called_at": {
+   "$date": "2026-11-21T16:42:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My glucose has been in the 60s before breakfast all week.\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09335",
+  "member_id": "LH-1006276",
+  "member_name": "Rosa Petrov",
+  "age": 35,
+  "called_at": {
+   "$date": "2026-11-21T23:15:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My allergy medicine isn't working and I'm congested all day.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09054",
+  "member_id": "LH-1004568",
+  "member_name": "Dorothy Ingram",
+  "age": 46,
+  "called_at": {
+   "$date": "2026-11-22T07:39:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"It burns when I go to the bathroom and I'm going every twenty minutes.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09068",
+  "member_id": "LH-1004071",
+  "member_name": "Steven Vaughn",
+  "age": 83,
+  "called_at": {
+   "$date": "2026-11-22T09:55:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Back pain",
+  "summary": "Member says: \"My back went out this morning and I can barely stand up straight.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09161",
+  "member_id": "LH-1006855",
+  "member_name": "Guadalupe Kim",
+  "age": 89,
+  "called_at": {
+   "$date": "2026-11-22T10:14:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09195",
+  "member_id": "LH-1011759",
+  "member_name": "Mark Cordova",
+  "age": 57,
+  "called_at": {
+   "$date": "2026-11-22T10:33:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"I tripped over the dog and landed on my hip, it's sore but I can walk.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09367",
+  "member_id": "LH-1007633",
+  "member_name": "Deborah Underwood",
+  "age": 92,
+  "called_at": {
+   "$date": "2026-11-22T16:54:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09044",
+  "member_id": "LH-1008785",
+  "member_name": "Donald Turner",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-11-22T23:21:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"My mother slipped in the bathroom this morning, she's bruised but says she's fine.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09063",
+  "member_id": "LH-1002990",
+  "member_name": "Lisa Foster",
+  "age": 82,
+  "called_at": {
+   "$date": "2026-11-23T09:25:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"The room spins when I turn my head to the left.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09239",
+  "member_id": "LH-1011319",
+  "member_name": "Mark Lawson",
+  "age": 83,
+  "called_at": {
+   "$date": "2026-11-23T11:38:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09287",
+  "member_id": "LH-1011083",
+  "member_name": "Kenneth Herrera",
+  "age": 21,
+  "called_at": {
+   "$date": "2026-11-23T15:41:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09024",
+  "member_id": "LH-1013692",
+  "member_name": "Nancy Sanders",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-11-23T20:01:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"There's a rash on my chest that started after I switched laundry detergent.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09112",
+  "member_id": "LH-1009996",
+  "member_name": "Brian Benitez",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-11-23T20:44:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"My mother slipped in the bathroom this morning, she's bruised but says she's fine.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09185",
+  "member_id": "LH-1001715",
+  "member_name": "Donna Chen",
+  "age": 69,
+  "called_at": {
+   "$date": "2026-11-23T22:37:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Back pain",
+  "summary": "Member says: \"My back went out this morning and I can barely stand up straight.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09296",
+  "member_id": "LH-1011345",
+  "member_name": "Michelle Jenkins",
+  "age": 76,
+  "called_at": {
+   "$date": "2026-11-23T23:15:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I woke up with body aches, chills and a fever of 101.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09325",
+  "member_id": "LH-1001223",
+  "member_name": "Susan Underwood",
+  "age": 46,
+  "called_at": {
+   "$date": "2026-11-23T23:55:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"It burns when I go to the bathroom and I'm going every twenty minutes.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09151",
+  "member_id": "LH-1003449",
+  "member_name": "William Ellis",
+  "age": 37,
+  "called_at": {
+   "$date": "2026-11-24T08:37:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"I've been lightheaded getting out of bed the last few mornings.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09290",
+  "member_id": "LH-1012111",
+  "member_name": "Fatima Nguyen",
+  "age": 73,
+  "called_at": {
+   "$date": "2026-11-24T11:33:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Reviewed warning signs with the caller.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09129",
+  "member_id": "LH-1001285",
+  "member_name": "Yolanda Herrera",
+  "age": 51,
+  "called_at": {
+   "$date": "2026-11-24T13:26:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09187",
+  "member_id": "LH-1008809",
+  "member_name": "James Petrov",
+  "age": 32,
+  "called_at": {
+   "$date": "2026-11-24T15:02:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I woke up with body aches, chills and a fever of 101.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09175",
+  "member_id": "LH-1013108",
+  "member_name": "Susan Sanders",
+  "age": 49,
+  "called_at": {
+   "$date": "2026-11-24T15:43:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09009",
+  "member_id": "LH-0045733",
+  "member_name": "Bernice Tolliver",
+  "age": 75,
+  "called_at": {
+   "$date": "2026-11-24T18:20:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Bloating and ankle swelling",
+  "summary": "Member says: \"My belly feels bloated and tight, my ankles puff up by the evening, and I've put on four pounds in three days. I can't lie flat without feeling like I'm drowning.\" Advised to call her doctor in the morning and to call 911 if breathing becomes difficult at rest.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-31655"
+ },
+ {
+  "call_id": "NL-2026-09141",
+  "member_id": "LH-1013385",
+  "member_name": "Linda Vaughn",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-11-24T22:18:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"I've had a cough and runny nose for four days, no fever.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20449"
+ },
+ {
+  "call_id": "NL-2026-09020",
+  "member_id": "LH-1004285",
+  "member_name": "James Ellis",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-11-24T22:25:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Dental swelling",
+  "summary": "Member says: \"My face is swollen after a tooth extraction yesterday and it hurts to open my mouth.\" Advised to call the dental office this morning.",
+  "disposition": "Call dentist",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09293",
+  "member_id": "LH-1009804",
+  "member_name": "Richard Lozano",
+  "age": 56,
+  "called_at": {
+   "$date": "2026-11-25T07:31:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Reviewed warning signs with the caller.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09355",
+  "member_id": "LH-1005174",
+  "member_name": "James Jenkins",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-11-25T10:51:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My toddler woke up hot, 102 under the arm, and pulling at her ear.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09104",
+  "member_id": "LH-1005983",
+  "member_name": "Amanda Underwood",
+  "age": 47,
+  "called_at": {
+   "$date": "2026-11-25T14:45:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"My surgical incision from last week is red around the edges and a little warm.\" Reviewed warning signs with the caller.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09337",
+  "member_id": "LH-1007125",
+  "member_name": "Yolanda Owens",
+  "age": 72,
+  "called_at": {
+   "$date": "2026-11-25T16:15:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"It burns when I go to the bathroom and I'm going every twenty minutes.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09014",
+  "member_id": "LH-1012639",
+  "member_name": "Kwame Young",
+  "age": 45,
+  "called_at": {
+   "$date": "2026-11-25T18:27:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Ankle injury",
+  "summary": "Member says: \"I rolled my ankle on the stairs this afternoon and it's swollen and purple. I can put a little weight on it.\" Advised rest, ice, elevation, and urgent care tomorrow if no better.",
+  "disposition": "Self-care advice",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20037"
+ },
+ {
+  "call_id": "NL-2026-09268",
+  "member_id": "LH-1007413",
+  "member_name": "Linda Alvarado",
+  "age": 63,
+  "called_at": {
+   "$date": "2026-11-25T19:56:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My three-year-old has had a fever of 101 since this afternoon and is fussy but drinking.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09048",
+  "member_id": "LH-1000988",
+  "member_name": "Andrew Zavala",
+  "age": 64,
+  "called_at": {
+   "$date": "2026-11-25T20:44:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09155",
+  "member_id": "LH-1009790",
+  "member_name": "Ngozi Ibarra",
+  "age": 73,
+  "called_at": {
+   "$date": "2026-11-26T09:34:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"I tripped over the dog and landed on my hip, it's sore but I can walk.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09244",
+  "member_id": "LH-1010503",
+  "member_name": "Jorge Jimenez",
+  "age": 78,
+  "called_at": {
+   "$date": "2026-11-26T10:12:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My home monitor says 168 over 98 and I feel fine, should I worry?\" Caller agreed with the plan.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09288",
+  "member_id": "LH-1002230",
+  "member_name": "Fatima Escobar",
+  "age": 58,
+  "called_at": {
+   "$date": "2026-11-26T11:11:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Back pain",
+  "summary": "Member says: \"I lifted a box over the weekend and my lower back has been seizing up ever since.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09037",
+  "member_id": "LH-1002582",
+  "member_name": "Melissa Dawson",
+  "age": 54,
+  "called_at": {
+   "$date": "2026-11-26T11:59:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09040",
+  "member_id": "LH-1000365",
+  "member_name": "Anthony Young",
+  "age": 27,
+  "called_at": {
+   "$date": "2026-11-26T13:08:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09078",
+  "member_id": "LH-1006065",
+  "member_name": "Sandra Anderson",
+  "age": 54,
+  "called_at": {
+   "$date": "2026-11-26T13:11:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Caller agreed with the plan.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09096",
+  "member_id": "LH-1013029",
+  "member_name": "Kenneth Lawson",
+  "age": 36,
+  "called_at": {
+   "$date": "2026-11-26T16:06:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My three-year-old has had a fever of 101 since this afternoon and is fussy but drinking.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09168",
+  "member_id": "LH-1007755",
+  "member_name": "Ana Russell",
+  "age": 76,
+  "called_at": {
+   "$date": "2026-11-26T16:18:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"I have burning when I urinate and some pressure low in my belly.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09026",
+  "member_id": "LH-1001510",
+  "member_name": "Michelle Sanders",
+  "age": 45,
+  "called_at": {
+   "$date": "2026-11-26T18:50:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"I tripped over the dog and landed on my hip, it's sore but I can walk.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20688"
+ },
+ {
+  "call_id": "NL-2026-09032",
+  "member_id": "LH-1012747",
+  "member_name": "Barbara Chen",
+  "age": 24,
+  "called_at": {
+   "$date": "2026-11-26T22:16:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09209",
+  "member_id": "LH-1002789",
+  "member_name": "Carlos Ingram",
+  "age": 25,
+  "called_at": {
+   "$date": "2026-11-26T22:16:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09262",
+  "member_id": "LH-1002816",
+  "member_name": "Deborah Russell",
+  "age": 86,
+  "called_at": {
+   "$date": "2026-11-27T08:54:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09364",
+  "member_id": "LH-1006708",
+  "member_name": "Thomas Vaughn",
+  "age": 39,
+  "called_at": {
+   "$date": "2026-11-27T11:55:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"My surgical incision from last week is red around the edges and a little warm.\" Advice given per protocol.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09061",
+  "member_id": "LH-1011230",
+  "member_name": "Lisa Mensah",
+  "age": 24,
+  "called_at": {
+   "$date": "2026-11-27T12:53:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"I have burning when I urinate and some pressure low in my belly.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09257",
+  "member_id": "LH-1000158",
+  "member_name": "John Ibarra",
+  "age": 65,
+  "called_at": {
+   "$date": "2026-11-27T13:14:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"I cut my hand slicing vegetables, it's deep and still bleeding through the bandage.\" Reviewed warning signs with the caller.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09034",
+  "member_id": "LH-1012563",
+  "member_name": "Amara Graham",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-11-27T14:44:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I get these migraines and this one won't quit, I've taken my usual medicine twice.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09143",
+  "member_id": "LH-1006986",
+  "member_name": "Omar Singh",
+  "age": 49,
+  "called_at": {
+   "$date": "2026-11-27T16:45:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"It burns when I go to the bathroom and I'm going every twenty minutes.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09060",
+  "member_id": "LH-1012410",
+  "member_name": "Thomas Ellis",
+  "age": 66,
+  "called_at": {
+   "$date": "2026-11-27T21:02:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Back pain",
+  "summary": "Member says: \"I lifted a box over the weekend and my lower back has been seizing up ever since.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20982"
+ },
+ {
+  "call_id": "NL-2026-09120",
+  "member_id": "LH-1010042",
+  "member_name": "Richard Anderson",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-11-27T21:39:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09148",
+  "member_id": "LH-1011645",
+  "member_name": "Dorothy Rios",
+  "age": 26,
+  "called_at": {
+   "$date": "2026-11-27T22:17:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09006",
+  "member_id": "LH-0022458",
+  "member_name": "Frank Delgado",
+  "age": 81,
+  "called_at": {
+   "$date": "2026-11-27T23:30:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Waking up gasping",
+  "summary": "Member says: \"My shoes don't fit anymore, both feet. I wake up around two in the morning gasping and have to sit on the edge of the bed until it passes. My belt is two notches tighter than it was a month ago.\" No chest pain. Advised same-day appointment with his primary care doctor.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09319",
+  "member_id": "LH-1000318",
+  "member_name": "Karen Chen",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-11-28T11:19:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"My inhaler refill was denied at the pharmacy and I have two puffs left.\" Reviewed warning signs with the caller.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09190",
+  "member_id": "LH-1006578",
+  "member_name": "Yolanda Fuentes",
+  "age": 23,
+  "called_at": {
+   "$date": "2026-11-28T13:44:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My blood pressure was 90 over 55 this morning and I felt dizzy standing up.\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09165",
+  "member_id": "LH-1000926",
+  "member_name": "George Jimenez",
+  "age": 35,
+  "called_at": {
+   "$date": "2026-11-28T15:28:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My seasonal allergies are terrible, sneezing and itchy eyes, what can I take?\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09042",
+  "member_id": "LH-1005806",
+  "member_name": "John Parker",
+  "age": 84,
+  "called_at": {
+   "$date": "2026-11-28T16:12:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"Do I need a referral to see a dermatologist?\" Caller agreed with the plan.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09109",
+  "member_id": "LH-1013572",
+  "member_name": "Ramon Rios",
+  "age": 62,
+  "called_at": {
+   "$date": "2026-11-28T18:05:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Reviewed warning signs with the caller.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09228",
+  "member_id": "LH-1011777",
+  "member_name": "Robert Turner",
+  "age": 65,
+  "called_at": {
+   "$date": "2026-11-28T18:49:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09118",
+  "member_id": "LH-1008492",
+  "member_name": "Rosa Lawson",
+  "age": 43,
+  "called_at": {
+   "$date": "2026-11-28T19:10:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09091",
+  "member_id": "LH-1006042",
+  "member_name": "Sandra Salazar",
+  "age": 30,
+  "called_at": {
+   "$date": "2026-11-28T20:29:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My allergy medicine isn't working and I'm congested all day.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09275",
+  "member_id": "LH-1009888",
+  "member_name": "Matthew Foster",
+  "age": 86,
+  "called_at": {
+   "$date": "2026-11-28T23:59:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My sugar was 310 this morning and I don't know whether to take extra insulin.\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09127",
+  "member_id": "LH-1007180",
+  "member_name": "Anthony Jenkins",
+  "age": 70,
+  "called_at": {
+   "$date": "2026-11-29T16:07:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20019"
+ },
+ {
+  "call_id": "NL-2026-09102",
+  "member_id": "LH-1004087",
+  "member_name": "Donna Ingram",
+  "age": 32,
+  "called_at": {
+   "$date": "2026-11-29T17:44:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"My inhaler refill was denied at the pharmacy and I have two puffs left.\" Caller agreed with the plan.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09064",
+  "member_id": "LH-1004185",
+  "member_name": "Mei Pacheco",
+  "age": 30,
+  "called_at": {
+   "$date": "2026-11-29T18:02:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Nausea",
+  "summary": "Member says: \"I've been throwing up since last night and can't keep water down.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09373",
+  "member_id": "LH-1001960",
+  "member_name": "Richard Young",
+  "age": 53,
+  "called_at": {
+   "$date": "2026-11-29T18:04:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Urinary symptoms",
+  "summary": "Member says: \"I have burning when I urinate and some pressure low in my belly.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09301",
+  "member_id": "LH-1001348",
+  "member_name": "Luis Baker",
+  "age": 82,
+  "called_at": {
+   "$date": "2026-11-29T19:12:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I get these migraines and this one won't quit, I've taken my usual medicine twice.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09027",
+  "member_id": "LH-1004053",
+  "member_name": "Betty Parker",
+  "age": 67,
+  "called_at": {
+   "$date": "2026-11-29T19:52:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My seasonal allergies are terrible, sneezing and itchy eyes, what can I take?\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09356",
+  "member_id": "LH-1013187",
+  "member_name": "Carol Jenkins",
+  "age": 55,
+  "called_at": {
+   "$date": "2026-11-29T22:26:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Back pain",
+  "summary": "Member says: \"I lifted a box over the weekend and my lower back has been seizing up ever since.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09154",
+  "member_id": "LH-1006115",
+  "member_name": "Mei Haddad",
+  "age": 76,
+  "called_at": {
+   "$date": "2026-11-30T11:24:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09329",
+  "member_id": "LH-1010655",
+  "member_name": "Ronald Ochoa",
+  "age": 73,
+  "called_at": {
+   "$date": "2026-11-30T22:56:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09346",
+  "member_id": "LH-1010527",
+  "member_name": "Luis Lozano",
+  "age": 79,
+  "called_at": {
+   "$date": "2026-11-30T23:31:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My left eye is pink and watery and feels gritty.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09116",
+  "member_id": "LH-1004691",
+  "member_name": "Andrew Ochoa",
+  "age": 50,
+  "called_at": {
+   "$date": "2026-12-01T09:02:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Chest pain",
+  "summary": "Member says: \"I'm having chest pain that started while I was mowing the lawn.\" Advice given per protocol.",
+  "disposition": "Go to the emergency department now",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09021",
+  "member_id": "LH-1002574",
+  "member_name": "Wei Zimmerman",
+  "age": 57,
+  "called_at": {
+   "$date": "2026-12-01T12:28:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09122",
+  "member_id": "LH-1008980",
+  "member_name": "Betty Ellis",
+  "age": 32,
+  "called_at": {
+   "$date": "2026-12-01T17:14:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Chest pain",
+  "summary": "Member says: \"I'm having chest pain that started while I was mowing the lawn.\" Advice given per protocol.",
+  "disposition": "Go to the emergency department now",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09224",
+  "member_id": "LH-1005199",
+  "member_name": "Ramon Turner",
+  "age": 83,
+  "called_at": {
+   "$date": "2026-12-01T18:03:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"My surgical incision from last week is red around the edges and a little warm.\" Advice given per protocol.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09046",
+  "member_id": "LH-1013461",
+  "member_name": "Elizabeth Escobar",
+  "age": 43,
+  "called_at": {
+   "$date": "2026-12-01T18:30:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09333",
+  "member_id": "LH-1010979",
+  "member_name": "Kimberly Escobar",
+  "age": 39,
+  "called_at": {
+   "$date": "2026-12-01T23:40:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09145",
+  "member_id": "LH-1001462",
+  "member_name": "Kimberly Ochoa",
+  "age": 51,
+  "called_at": {
+   "$date": "2026-12-02T09:47:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09117",
+  "member_id": "LH-1005831",
+  "member_name": "Ngozi Escobar",
+  "age": 71,
+  "called_at": {
+   "$date": "2026-12-02T10:18:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Ear pain",
+  "summary": "Member says: \"My ear has been aching since my flight yesterday and I can't hear well out of it.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09253",
+  "member_id": "LH-1012388",
+  "member_name": "John Mensah",
+  "age": 39,
+  "called_at": {
+   "$date": "2026-12-02T12:21:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09172",
+  "member_id": "LH-1002922",
+  "member_name": "Margaret Fuentes",
+  "age": 78,
+  "called_at": {
+   "$date": "2026-12-02T14:47:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Eye irritation",
+  "summary": "Member says: \"My eye is red and crusty this morning and my kid had the same thing last week.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09348",
+  "member_id": "LH-1007892",
+  "member_name": "Amara Owens",
+  "age": 24,
+  "called_at": {
+   "$date": "2026-12-02T15:03:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"I ran out of my blood pressure pills and the pharmacy says they need a new prescription.\" Reviewed warning signs with the caller.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09273",
+  "member_id": "LH-1012694",
+  "member_name": "Amara Quinn",
+  "age": 83,
+  "called_at": {
+   "$date": "2026-12-02T17:37:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"I've been lightheaded getting out of bed the last few mornings.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09284",
+  "member_id": "LH-1006736",
+  "member_name": "Donna Herrera",
+  "age": 83,
+  "called_at": {
+   "$date": "2026-12-02T18:56:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Chest pain",
+  "summary": "Member says: \"I'm having chest pain that started while I was mowing the lawn.\" Reviewed warning signs with the caller.",
+  "disposition": "Go to the emergency department now",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09003",
+  "member_id": "LH-0036871",
+  "member_name": "Marlene Oduya",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-12-02T19:05:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Winded and legs feel heavy",
+  "summary": "Member says: \"My legs feel like they're full of water and I get winded just walking to the mailbox. I've been sleeping in my chair for three nights because lying down makes me cough.\" Advised to call her doctor in the morning and to go to the emergency department if breathing worsens.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-31722"
+ },
+ {
+  "call_id": "NL-2026-09029",
+  "member_id": "LH-1005708",
+  "member_name": "Steven Navarro",
+  "age": 87,
+  "called_at": {
+   "$date": "2026-12-03T12:22:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09057",
+  "member_id": "LH-1006494",
+  "member_name": "Teresa Lozano",
+  "age": 81,
+  "called_at": {
+   "$date": "2026-12-03T12:43:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Reviewed warning signs with the caller.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09238",
+  "member_id": "LH-1006060",
+  "member_name": "Andrew Owens",
+  "age": 25,
+  "called_at": {
+   "$date": "2026-12-03T17:29:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I get these migraines and this one won't quit, I've taken my usual medicine twice.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09216",
+  "member_id": "LH-1003648",
+  "member_name": "Hiroshi Okafor",
+  "age": 69,
+  "called_at": {
+   "$date": "2026-12-03T21:12:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Ear pain",
+  "summary": "Member says: \"My son says his ear hurts and he had a cold last week.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09086",
+  "member_id": "LH-1007033",
+  "member_name": "Wei Nguyen",
+  "age": 45,
+  "called_at": {
+   "$date": "2026-12-04T07:41:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09297",
+  "member_id": "LH-1005956",
+  "member_name": "Donna Navarro",
+  "age": 31,
+  "called_at": {
+   "$date": "2026-12-04T08:20:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"I cut my hand slicing vegetables, it's deep and still bleeding through the bandage.\" Advice given per protocol.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09281",
+  "member_id": "LH-1000670",
+  "member_name": "Michelle Zimmerman",
+  "age": 77,
+  "called_at": {
+   "$date": "2026-12-04T10:17:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"My mother slipped in the bathroom this morning, she's bruised but says she's fine.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09183",
+  "member_id": "LH-1010433",
+  "member_name": "Jessica Mitchell",
+  "age": 79,
+  "called_at": {
+   "$date": "2026-12-04T12:34:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I get these migraines and this one won't quit, I've taken my usual medicine twice.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09363",
+  "member_id": "LH-1006782",
+  "member_name": "Sandra Underwood",
+  "age": 70,
+  "called_at": {
+   "$date": "2026-12-04T13:35:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Flu symptoms",
+  "summary": "Member says: \"I woke up with body aches, chills and a fever of 101.\" Caller agreed with the plan.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09198",
+  "member_id": "LH-1010593",
+  "member_name": "Richard Mitchell",
+  "age": 47,
+  "called_at": {
+   "$date": "2026-12-04T14:01:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My allergy medicine isn't working and I'm congested all day.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09232",
+  "member_id": "LH-1000011",
+  "member_name": "Mary Young",
+  "age": 74,
+  "called_at": {
+   "$date": "2026-12-05T08:11:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Fall at home",
+  "summary": "Member says: \"My mother slipped in the bathroom this morning, she's bruised but says she's fine.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-21348"
+ },
+ {
+  "call_id": "NL-2026-09370",
+  "member_id": "LH-1012345",
+  "member_name": "Michelle Zavala",
+  "age": 34,
+  "called_at": {
+   "$date": "2026-12-05T10:37:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"I got a bill from the hospital and I'm not sure if I should pay it.\" Caller agreed with the plan.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09250",
+  "member_id": "LH-1006449",
+  "member_name": "Linda Underwood",
+  "age": 50,
+  "called_at": {
+   "$date": "2026-12-05T12:35:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My toddler woke up hot, 102 under the arm, and pulling at her ear.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09002",
+  "member_id": "LH-0040125",
+  "member_name": "Gerald Finch",
+  "age": 79,
+  "called_at": {
+   "$date": "2026-12-05T20:15:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Swelling and night cough",
+  "summary": "Member says: \"My wedding ring won't come off and my socks leave deep marks in my legs by dinner time. I've been coughing at night and I need three pillows to get any sleep. I'm up six pounds in a week.\" Denies chest pain. Advised to call his cardiologist in the morning and weigh himself daily.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-31790"
+ },
+ {
+  "call_id": "NL-2026-09087",
+  "member_id": "LH-1013703",
+  "member_name": "Robert Jimenez",
+  "age": 42,
+  "called_at": {
+   "$date": "2026-12-06T09:22:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My blood pressure was 90 over 55 this morning and I felt dizzy standing up.\" Reviewed warning signs with the caller.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09306",
+  "member_id": "LH-1005708",
+  "member_name": "Steven Navarro",
+  "age": 87,
+  "called_at": {
+   "$date": "2026-12-06T13:02:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Medication refill",
+  "summary": "Member says: \"I ran out of my blood pressure pills and the pharmacy says they need a new prescription.\" Reviewed warning signs with the caller.",
+  "disposition": "Refill routed to PCP",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09081",
+  "member_id": "LH-1009019",
+  "member_name": "Yolanda Singh",
+  "age": 57,
+  "called_at": {
+   "$date": "2026-12-06T15:35:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Insurance question",
+  "summary": "Member says: \"Do I need a referral to see a dermatologist?\" Advice given per protocol.",
+  "disposition": "Transferred to member services",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09351",
+  "member_id": "LH-1006996",
+  "member_name": "Jennifer Benitez",
+  "age": 27,
+  "called_at": {
+   "$date": "2026-12-06T15:38:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"I have an itchy red rash on both forearms since I did yard work.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09226",
+  "member_id": "LH-1006475",
+  "member_name": "Jessica Keller",
+  "age": 85,
+  "called_at": {
+   "$date": "2026-12-06T15:56:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Headache",
+  "summary": "Member says: \"I've had a pounding headache behind my eyes for two days and light bothers me.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09011",
+  "member_id": "LH-0058204",
+  "member_name": "Luis Camacho",
+  "age": 66,
+  "called_at": {
+   "$date": "2026-12-06T21:10:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Short of breath with chores",
+  "summary": "Member says: \"I get so short of breath doing the dishes that I have to sit down halfway through. My feet are swollen and my pants are tight around the waist even though I'm not eating any more than usual.\" Advised to call his primary care doctor in the morning and weigh himself every day.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-31820"
+ },
+ {
+  "call_id": "NL-2026-09225",
+  "member_id": "LH-1013338",
+  "member_name": "Kenneth Nguyen",
+  "age": 88,
+  "called_at": {
+   "$date": "2026-12-07T08:38:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"There's a rash on my chest that started after I switched laundry detergent.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09245",
+  "member_id": "LH-1006264",
+  "member_name": "Sandra Russell",
+  "age": 63,
+  "called_at": {
+   "$date": "2026-12-07T08:41:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Rash",
+  "summary": "Member says: \"There's a rash on my chest that started after I switched laundry detergent.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09126",
+  "member_id": "LH-1012817",
+  "member_name": "Amara Kim",
+  "age": 28,
+  "called_at": {
+   "$date": "2026-12-07T09:36:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Blood pressure reading",
+  "summary": "Member says: \"My home monitor says 168 over 98 and I feel fine, should I worry?\" Advice given per protocol.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09030",
+  "member_id": "LH-1009943",
+  "member_name": "George Salazar",
+  "age": 64,
+  "called_at": {
+   "$date": "2026-12-07T11:15:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"The room spins when I turn my head to the left.\" Reviewed warning signs with the caller.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09100",
+  "member_id": "LH-1001486",
+  "member_name": "Wei Salazar",
+  "age": 91,
+  "called_at": {
+   "$date": "2026-12-07T16:24:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Wound care",
+  "summary": "Member says: \"I cut my hand slicing vegetables, it's deep and still bleeding through the bandage.\" Caller agreed with the plan.",
+  "disposition": "Urgent care today",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09188",
+  "member_id": "LH-1013848",
+  "member_name": "Edward Vaughn",
+  "age": 79,
+  "called_at": {
+   "$date": "2026-12-07T17:09:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I feel on edge all the time since my father passed and I'm not sleeping.\" Caller agreed with the plan.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09015",
+  "member_id": "LH-1003985",
+  "member_name": "Donna Parker",
+  "age": 83,
+  "called_at": {
+   "$date": "2026-12-07T18:44:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Insect sting",
+  "summary": "Member says: \"I got stung by a bee on the back of my hand an hour ago and it's swollen and itchy.\" No trouble breathing, no hives elsewhere. Advised cold compress and an antihistamine.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09298",
+  "member_id": "LH-1004161",
+  "member_name": "John Navarro",
+  "age": 65,
+  "called_at": {
+   "$date": "2026-12-07T20:14:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Dizziness",
+  "summary": "Member says: \"I've been lightheaded getting out of bed the last few mornings.\" Advice given per protocol.",
+  "disposition": "Same-day appointment",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09017",
+  "member_id": "LH-1010987",
+  "member_name": "Margaret Nakamura",
+  "age": 63,
+  "called_at": {
+   "$date": "2026-12-07T21:31:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Sore throat",
+  "summary": "Member says: \"I have a swollen gland under my jaw and a sore throat for two days.\" No fever. Advised fluids and to see primary care if not better in three days.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09001",
+  "member_id": "LH-0048213",
+  "member_name": "Dolores Reyes",
+  "age": 72,
+  "called_at": {
+   "$date": "2026-12-07T22:40:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Swelling and trouble breathing",
+  "summary": "Member says: \"I got home from Cedar Ridge four days ago. My ankles are so swollen I can't get my shoes on, and I've been sleeping in the recliner because I can't breathe when I lie down flat. The scale says I'm up five pounds since I got home. The pharmacy wanted forty-seven dollars for the new heart pill and I told them I'd come back for it.\" No chest pain. Speaking in full sentences. Advised to call her primary care doctor first thing in the morning, and to call 911 if her breathing gets worse or she has chest pain. Flagged for care management follow-up.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-31877"
+ },
+ {
+  "call_id": "NL-2026-09115",
+  "member_id": "LH-1010223",
+  "member_name": "Ngozi Parker",
+  "age": 26,
+  "called_at": {
+   "$date": "2026-12-07T22:53:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Child with fever",
+  "summary": "Member says: \"My three-year-old has had a fever of 101 since this afternoon and is fussy but drinking.\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09181",
+  "member_id": "LH-1007422",
+  "member_name": "Betty Navarro",
+  "age": 68,
+  "called_at": {
+   "$date": "2026-12-08T15:57:00Z"
+  },
+  "nurse": "Derek Mwangi, RN",
+  "reason": "Anxiety",
+  "summary": "Member says: \"I've been having a racing heart and feeling panicky at night, I can't sleep.\" Advice given per protocol.",
+  "disposition": "Behavioral health referral",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20808"
+ },
+ {
+  "call_id": "NL-2026-09265",
+  "member_id": "LH-1007892",
+  "member_name": "Amara Owens",
+  "age": 24,
+  "called_at": {
+   "$date": "2026-12-08T16:20:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My allergy medicine isn't working and I'm congested all day.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09084",
+  "member_id": "LH-1001780",
+  "member_name": "Jessica Baker",
+  "age": 86,
+  "called_at": {
+   "$date": "2026-12-08T17:44:00Z"
+  },
+  "nurse": "Angela Brooks, RN",
+  "reason": "Chest pain",
+  "summary": "Member says: \"I've had a tight pressure in my chest for twenty minutes and my left arm feels heavy.\" Caller agreed with the plan.",
+  "disposition": "Go to the emergency department now",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09248",
+  "member_id": "LH-1010406",
+  "member_name": "Rosa Salazar",
+  "age": 43,
+  "called_at": {
+   "$date": "2026-12-08T19:25:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Allergies",
+  "summary": "Member says: \"My seasonal allergies are terrible, sneezing and itchy eyes, what can I take?\" Caller agreed with the plan.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09313",
+  "member_id": "LH-1002308",
+  "member_name": "Sarah Graham",
+  "age": 69,
+  "called_at": {
+   "$date": "2026-12-08T20:50:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Blood sugar question",
+  "summary": "Member says: \"My glucose has been in the 60s before breakfast all week.\" Advice given per protocol.",
+  "disposition": "Call PCP in the morning",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09219",
+  "member_id": "LH-1002629",
+  "member_name": "Karen Gallegos",
+  "age": 48,
+  "called_at": {
+   "$date": "2026-12-08T23:17:00Z"
+  },
+  "nurse": "Joan Petrakis, RN",
+  "reason": "Cough and cold",
+  "summary": "Member says: \"My head is congested and my throat is scratchy, I think it's a cold.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": false,
+  "discharge_id": null
+ },
+ {
+  "call_id": "NL-2026-09222",
+  "member_id": "LH-1013306",
+  "member_name": "Ngozi Foster",
+  "age": 78,
+  "called_at": {
+   "$date": "2026-12-08T23:17:00Z"
+  },
+  "nurse": "Lupe Castillo, RN",
+  "reason": "Back pain",
+  "summary": "Member says: \"I lifted a box over the weekend and my lower back has been seizing up ever since.\" Advice given per protocol.",
+  "disposition": "Self-care advice",
+  "recent_discharge": true,
+  "discharge_id": "DC-2026-20455"
+ }
+]

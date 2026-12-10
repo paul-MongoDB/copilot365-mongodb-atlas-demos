@@ -83,7 +83,7 @@ If you run long, skip Prompt 2.
   Auto. Auto did not call the connector in our tests. Use **Opus 5.5**, with **6.1 sol** as the
   backup. Rehearse with the model you will present on.
 - In Settings, Sources, confirm the Atlas connection is still signed in.
-- `stage/prompts.txt` open. Paste the prompts; don't type them.
+- `stage/prompts.md` open. Paste the prompts; don't type them.
 - A terminal at the project root, with the font enlarged.
 - [SETUP_ORIENTATION.md](../../SETUP_ORIENTATION.md) open for the wiring section at 2:00.
 - A recording of your own dry run, in case Copilot stalls. The repo does not include one.

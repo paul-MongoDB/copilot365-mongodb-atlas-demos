@@ -141,15 +141,19 @@ Do not substitute the Python database password for this interactive authorizatio
 
 ## 4. Add Teams and OneDrive context
 
-For Leafy Tech, create **Leafy Tech (DEMO) → Willow Bend Refresh** in Teams and publish the five
-posts from the [seed sheet](../demos/leafy-tech/teams/TEAMS_MESSAGES.md). “Posting for” names the
-fictional speaker; separate actor accounts are unnecessary.
+For Leafy Tech, create the team **Leafy Tech (DEMO)** with a **standard** channel
+**Willow Bend Refresh** in Teams and publish the five posts from the
+[seed sheet](../demos/leafy-tech/teams/TEAMS_MESSAGES.md). “Posting for” names the fictional
+speaker; separate actor accounts are unnecessary.
 
-Upload the three [OneDrive documents](../demos/leafy-tech/onedrive/) to a work folder and share
-them with the intended users. Allow time for search indexing, then test under those users'
-identities. Elapsed time alone is not proof of readiness. The
-[fallback channel export](../demos/leafy-tech/fallback/) can demonstrate document retrieval,
-but cannot establish retrieval of an actual Teams post.
+Create a folder named **Leafy Tech Demo** in your work OneDrive, upload the three
+[OneDrive documents](../demos/leafy-tech/onedrive/) and the
+[fallback channel export](../demos/leafy-tech/fallback/) to it, and share it with the intended
+users. Each demo's README names its own team, channel, folder and files.
+
+Allow time for search indexing, then test under those users' identities. Elapsed time alone is
+not proof of readiness. The fallback channel export can demonstrate document retrieval, but
+cannot establish retrieval of an actual Teams post.
 
 ## 5. Verify both retrieval paths
 

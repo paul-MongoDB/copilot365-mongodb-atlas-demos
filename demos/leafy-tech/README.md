@@ -2,7 +2,7 @@
 
 A fictional IT reseller checks a $930,950 laptop quote against live Atlas data, Teams notes and
 OneDrive documents. Built for technical audiences. The script is in `DEMO_SCRIPT.md`, the
-prompts in `stage/prompts.txt`, and the setup talk in
+prompts in `stage/prompts.md`, and the setup talk in
 [SETUP_ORIENTATION.md](../../SETUP_ORIENTATION.md).
 
 ## What is in this folder
@@ -10,7 +10,7 @@ prompts in `stage/prompts.txt`, and the setup talk in
 | Path | What it is |
 |---|---|
 | `DEMO_SCRIPT.md` | The story, timing, what to say, expected answers |
-| `stage/prompts.txt` | Prompts to paste into Copilot, plus fallbacks |
+| `stage/prompts.md` | Prompts to paste into Copilot, each with its expected response, plus fallbacks |
 | `data/*.json` | The generated data, committed so you can load it straight away |
 | `scripts/generate_data.py` | Rewrites `data/*.json`. Same output every run |
 | `scripts/load_atlas.py` | Loads `data/*.json` into Atlas and builds the indexes |
@@ -33,9 +33,16 @@ the connection fallback names `leafy_tech`, so change it there too.
 
 ### 1. Teams (do this at least two days ahead)
 
-Create the team **Leafy Tech (DEMO)** with a standard channel **Willow Bend Refresh**. Make the
-five posts in `teams/TEAMS_MESSAGES.md`, with the subjects shown. Teams posts can take several
-hours or more to become searchable by Copilot, so do this first.
+Teams posts can take several hours or more to become searchable by Copilot, so do this first.
+
+1. In Teams, create a new team named **Leafy Tech (DEMO)**. Sign in as the account you will
+   present with, so the posts are visible to it.
+2. In that team, add a **standard** channel named **Willow Bend Refresh**. Do not use a private
+   or shared channel.
+3. Open [teams/TEAMS_MESSAGES.md](teams/TEAMS_MESSAGES.md). For each of the five posts, in
+   order, start a new post in the channel, paste the subject into the subject box and the
+   message into the message box. Change nothing. Each message starts with "Posting for" and the
+   fictional speaker's name, so you post all five from your own account.
 
 ### 2. Atlas
 
@@ -68,15 +75,23 @@ Follow "Setup in five steps" in [SETUP_ORIENTATION.md](../../SETUP_ORIENTATION.m
 
 ### 4. OneDrive
 
-Upload the three files in `onedrive/` to your **work** OneDrive. If the Teams posts are not
-searchable yet, also upload `fallback/Willow Bend Refresh channel export.docx`. It holds the same
-posts.
+1. In your **work** OneDrive, the one that belongs to the account you present with, create a
+   folder named **Leafy Tech Demo**.
+2. Upload the three files in `onedrive/` to that folder:
+   - Quote and Discount Policy.docx
+   - Fabrikam Partner Rebate Program 2026.docx
+   - Willow Bend Health Master Purchase Agreement.docx
+3. Also upload `fallback/Willow Bend Refresh channel export.docx` to the same folder. It holds
+   the same five posts as Teams, so Copilot can find the team's notes if Teams has not indexed
+   them by demo day. When Copilot cites it, say "the team's notes", not "Teams".
+
+Do this at the same time as the Teams posts. OneDrive files also take time to become searchable.
 
 ### 5. Dry run
 
 Open a new Copilot chat. In Copilot's model picker, choose a named model, not Auto. Auto did not
 call the connector in our tests. This demo uses **Opus 5.5**, with **6.1 sol** as the backup.
-Rehearse with the model you will present on. Run every prompt in `stage/prompts.txt` once, in
+Rehearse with the model you will present on. Run every prompt in `stage/prompts.md` once, in
 order, in one chat. Record your own dry run, so you have something to show if Copilot stalls on
 stage.
 

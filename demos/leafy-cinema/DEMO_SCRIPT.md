@@ -50,7 +50,7 @@ aggregation example.
   New chats start on Auto. In Copilot's model picker, choose a named model, not Auto. Auto did
   not call the connector in our tests. We rehearsed this demo on **6.1 sol**. Rehearse with the
   model you will present on.
-- `stage/prompts.txt` open. Paste the prompts; don't type them.
+- `stage/prompts.md` open. Paste the prompts; don't type them.
 - A terminal at the project root for the live insert (the connection string loads from `.env`).
 - A recording of your own dry run, in case Copilot stalls. The repo does not include one.
 - The film from your last rehearsal is gone. If you are not sure, run:

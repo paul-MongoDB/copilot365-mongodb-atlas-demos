@@ -181,8 +181,8 @@ def teams_sheet() -> None:
     lines = [
         "# Teams messages to seed before the demo", "",
         "Teams posts can take several hours or more to become searchable. **Post them at least two days",
-        f"ahead.** If they are still missing on the day, upload `fallback/{CHANNEL} channel export.docx`",
-        "to OneDrive. It holds the same posts.", "",
+        f"ahead.** Also upload `fallback/{CHANNEL} channel export.docx` to the **Leafy Cinema Demo**",
+        "folder in OneDrive. It holds the same posts, in case Teams has not indexed them by demo day.", "",
         f"**Where:** create a team called **{TEAM}** with a standard channel called **{CHANNEL}**.",
         "Use the exact names. The expected answers do not depend on them, but the export file does.", "",
         "**Who posts:** if you post everything yourself, start each message with the italic line under",

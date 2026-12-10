@@ -11,7 +11,7 @@ Read `DEMO_SCRIPT.md` for the story, the beats and the expected answers.
 | Path | What it is |
 |---|---|
 | `DEMO_SCRIPT.md` | The story, timing, what to say, expected answers |
-| `stage/prompts.txt` | Prompts to paste into Copilot, plus Q&A prompts and fallbacks |
+| `stage/prompts.md` | Prompts to paste into Copilot, each with its expected response, plus Q&A prompts and fallbacks |
 | `scripts/demo_queries.py` | Runs every demo query directly on Atlas. `--check` checks the key numbers and exits 1 if one drifted |
 | `scripts/live_insert.py` | Adds one fictional film during the demo. `--undo` removes it |
 | `scripts/build_documents.py` | Builds the Word files and the Teams post sheet |
@@ -31,9 +31,15 @@ The scripts use the database `sample_mflix`. To use another name, set `MONGODB_D
 
 ### 1. Teams (do this at least two days ahead)
 
-Create the team **Leafy Cinema (DEMO)** with a channel **Hidden Gems**. Post the four
-messages from `teams/TEAMS_MESSAGES.md`, using the subjects shown. Teams posts can take
-several hours or more to become searchable by Copilot, so post them first.
+Teams posts can take several hours or more to become searchable by Copilot, so do this first.
+
+1. In Teams, create a new team named **Leafy Cinema (DEMO)**. Sign in as the account you will
+   present with, so the posts are visible to it.
+2. In that team, add a **standard** channel named **Hidden Gems**. Do not use a private or
+   shared channel.
+3. Open [teams/TEAMS_MESSAGES.md](teams/TEAMS_MESSAGES.md). For each of the four posts, in
+   order, start a new post in the channel, paste the subject into the subject box and the
+   message into the message box, as that file describes.
 
 ### 2. Atlas: sample data and vector index
 
@@ -67,8 +73,17 @@ Follow "Setup in five steps" in [SETUP_ORIENTATION.md](../../SETUP_ORIENTATION.m
 
 ### 4. OneDrive
 
-Upload the three files in `onedrive/` to your **work** OneDrive. If Teams isn't searchable yet,
-also upload `fallback/Hidden Gems channel export.docx`.
+1. In your **work** OneDrive, the one that belongs to the account you present with, create a
+   folder named **Leafy Cinema Demo**.
+2. Upload the three files in `onedrive/` to that folder:
+   - Hidden Gems Programming Guidelines.docx
+   - Hidden Gems Past Series Lineups.docx
+   - Film License Rate Card 2026.docx
+3. Also upload `fallback/Hidden Gems channel export.docx` to the same folder. It holds the same
+   four posts as Teams, so Copilot can find the team's notes if Teams has not indexed them by
+   demo day. When Copilot cites it, say "the team's notes", not "Teams".
+
+Do this at the same time as the Teams posts. OneDrive files also take time to become searchable.
 
 ### 5. Dry run
 

@@ -2,7 +2,9 @@
 
 Create a team called **Leafy Tech (DEMO)** with a standard channel called **Willow Bend Refresh**.
 For each post below, start a new post, paste the subject into the subject box, and paste the
-message into the message box. Change nothing.
+message into the message box. Change nothing. Post at least two days before you present, and
+upload `fallback/Willow Bend Refresh channel export.docx` to the **Leafy Tech Demo** folder in
+OneDrive at the same time, in case Teams has not indexed the posts by demo day.
 
 ---
 

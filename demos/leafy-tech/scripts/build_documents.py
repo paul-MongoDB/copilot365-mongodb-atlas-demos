@@ -143,7 +143,9 @@ def teams_sheet() -> None:
         "# Teams posts for the Leafy Tech demo", "",
         f"Create a team called **{TEAM}** with a standard channel called **{CHANNEL}**.",
         "For each post below, start a new post, paste the subject into the subject box, and paste the",
-        "message into the message box. Change nothing.", "", "---", ""]
+        "message into the message box. Change nothing. Post at least two days before you present, and",
+        f"upload `fallback/{CHANNEL} channel export.docx` to the **Leafy Tech Demo** folder in",
+        "OneDrive at the same time, in case Teams has not indexed the posts by demo day.", "", "---", ""]
     for i, (subject, sender, role, _date, paras) in enumerate(POSTS, 1):
         lines += [f"## Post {i}", "", "**Subject:**", "", "```", subject, "```", "", "**Message:**", "", "```",
                   f"Posting for {sender}, {role}:", "", *paras, "```", "", "---", ""]

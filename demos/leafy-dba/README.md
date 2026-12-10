@@ -7,7 +7,7 @@ and after adding a compound index. No business storyline or Microsoft 365 conten
 required.
 
 Presenter walkthrough: [DEMO_SCRIPT.md](DEMO_SCRIPT.md). Copy-and-paste questions:
-[stage/prompts.txt](stage/prompts.txt). Use this demo when the audience asks about operating
+[stage/prompts.md](stage/prompts.md). Use this demo when the audience asks about operating
 MongoDB rather than a sales, claims or movie workflow.
 
 ## What is live and what is synthetic
@@ -90,7 +90,7 @@ Do not run a reset while presenting or against a shared production workload.
    a private file that git ignores, and replace `<PROJECT_ID>` and `<CLUSTER_NAME>` there:
 
    ```bash
-   cp demos/leafy-dba/stage/prompts.txt demos/leafy-dba/stage/prompts.local.txt
+   cp demos/leafy-dba/stage/prompts.md demos/leafy-dba/stage/prompts.local.md
    ```
 
 4. Rehearse prompts 2 through 7 on that cluster. Confirm the source actually exposes inventory,

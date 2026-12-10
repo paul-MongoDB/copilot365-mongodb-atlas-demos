@@ -1,8 +1,8 @@
 # Teams messages to seed before the demo
 
 Teams posts can take several hours or more to become searchable. **Post them at least two days
-ahead.** If they are still missing on the day, upload `fallback/Hidden Gems channel export.docx`
-to OneDrive. It holds the same posts.
+ahead.** Also upload `fallback/Hidden Gems channel export.docx` to the **Leafy Cinema Demo**
+folder in OneDrive. It holds the same posts, in case Teams has not indexed them by demo day.
 
 **Where:** create a team called **Leafy Cinema (DEMO)** with a standard channel called **Hidden Gems**.
 Use the exact names. The expected answers do not depend on them, but the export file does.

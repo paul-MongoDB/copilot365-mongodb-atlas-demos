@@ -27,7 +27,7 @@ check must say PASS.
 
 - Open Copilot Chat with the Atlas source signed in and a rehearsed tool-capable model.
 - In the prompts below, replace `<PROJECT_ID>` and `<CLUSTER_NAME>` with the sandbox values from
-  rehearsal. Or copy `stage/prompts.txt` to `stage/prompts.local.txt`, which git ignores, fill
+  rehearsal. Or copy `stage/prompts.md` to `stage/prompts.local.md`, which git ignores, fill
   the values in once and paste from there.
 - Open a terminal at the repository root and enlarge its font. Keep the workload output in
   the scrollback: it is your fallback for prompts 4 and 5.
