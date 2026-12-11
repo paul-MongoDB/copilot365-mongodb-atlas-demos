@@ -5,6 +5,9 @@ OneDrive documents. Built for technical audiences. The script is in `DEMO_SCRIPT
 prompts in `stage/prompts.md`, and the setup talk in
 [SETUP_ORIENTATION.md](../../SETUP_ORIENTATION.md).
 
+For a classroom sharing one database, use the [workshop edition](workshop/README.md).
+Each learner retrieves a separate live receipt while shared inventory stays at the baseline.
+
 ## What is in this folder
 
 | Path | What it is |
@@ -16,6 +19,7 @@ prompts in `stage/prompts.md`, and the setup talk in
 | `scripts/load_atlas.py` | Loads `data/*.json` into Atlas and builds the indexes |
 | `scripts/demo_queries.py` | Runs every demo query directly on Atlas. `--check` exits 1 if a checked number drifted |
 | `scripts/live_insert.py` | Lands a truck of laptops during the demo. `--undo` reverses it |
+| `workshop/` | Multi-learner receipt exercise, Copilot prompts, and lab action setup |
 | `scripts/build_documents.py` | Builds the Word files and the Teams post sheet |
 | `teams/TEAMS_MESSAGES.md` | Five Teams posts to make (subjects included) |
 | `onedrive/` | Three Word files to upload to your work OneDrive |
