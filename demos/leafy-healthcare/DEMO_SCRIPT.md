@@ -16,7 +16,7 @@ Ask the questions a care lead would ask. After Copilot answers, use its citation
 | 6:30 | Another Cedar Ridge discharge comes in while you’re looking. |
 | 9:30 | Set up Walter’s care before he runs into the same gaps. |
 
-If you have one prompt, close on the $47 prescription and Priya’s next step. If you have two, close on one caller’s quote. For the full run, keep going in order. Adjust the pacing after rehearsing with your presenting account.
+If you have one prompt, close on what the team found and who needs to act today. If you have two, close on one caller’s quote. For the full run, keep going in order. Adjust the pacing after rehearsing with your presenting account.
 
 ## 1. What does Dolores need today?
 
@@ -26,9 +26,9 @@ If you have one prompt, close on the $47 prescription and Priya’s next step. I
 I need to call Dolores Reyes’s daughter back. Four days after Dolores came home, the nurse still hasn’t visited. What did Dolores tell us when she called last night? Did she get all her prescriptions filled, and what’s holding up the nurse visit? Give me today’s priorities, who can help with each, and what you’re basing that on.
 ```
 
-**Show the first action.** Open Dolores’s nurse line record. Last night she reported gaining five pounds and sleeping in a recliner because she couldn’t breathe lying flat. Section 3 of Leafy Healthcare’s program guide calls for a same-day RN callback and a call to the treating physician’s office. As team lead, assign an RN to make those calls. Jasmine can return Carmen’s call today.
+**Show the first action.** Open Jasmine’s Teams post about Carmen’s call. Then show what Dolores herself told the nurse line in Atlas. She reported gaining five pounds and sleeping in a recliner because she couldn’t breathe lying flat. Open section 3 of the OneDrive program guide for the same-day RN callback and the call to the treating physician’s office. As team lead, assign an RN to make those calls. Jasmine can return Carmen’s call today.
 
-**Then show the prescription.** Open the evidence behind that action. Give the audience a moment to read the dollar amounts.
+**Then show what’s holding up care.** In Atlas, expand the prescriptions to show two fills and the $47 reversal. Open the authorization to show the decision deadline, the pending status, and Ben’s name. If you have time to follow the prescription through to a fix, ask “Can we get Dolores’s $47 copay down, and who can help?” Use these sources when the answer cites them.
 
 | Where to look | What to point out |
 |---|---|
@@ -36,9 +36,9 @@ I need to call Dolores Reyes’s daughter back. Four days after Dolores came hom
 | OneDrive benefit guide | The Heart Failure Medication Program covers this medicine at $0 for 90 days after discharge. |
 | Priya’s team post | The pharmacy needs an override. Priya, the plan pharmacist, offers to call it in. |
 
-Show the $47 reversal and the $0 benefit side by side. Then point to Priya’s role. If Copilot cites the OneDrive channel export, say “This is Priya’s update from the team’s saved notes.” If the answer calls for clinical assessment in general terms, open section 3 of the program guide and point out the two calls it requires.
+If the follow-up finds both, show the $47 reversal alongside the $0 benefit and point to Priya’s role. If Copilot cites the OneDrive channel export, say “This is the team’s saved notes.”
 
-**Close here if time is up:** “I started with a call about a home nurse. Now I know who needs to call Dolores today. And the medicine she left at the pharmacy over $47? Our plan covers it at $0. Priya can call the pharmacy this morning.”
+**Close here if time is up:** “Carmen called about a missed nurse visit. Now I know who needs to call Dolores today, why the nurse hasn’t come, and which prescription is still at the pharmacy.”
 
 If someone asks about the original home nurse request, open **PA-2026-88412**. It is still pending after its 72-hour deadline. Ben, the utilization management nurse, can review the attached order and supporting facts against policy MP-114. The approval decision is his.
 
@@ -54,7 +54,9 @@ Open one of the matching calls and read a line. For example, Gerald Finch told t
 
 **Close here if time is up:** “Those are the member’s own words. I can open the call, see whether they recently came home, and ask a nurse to review it.”
 
-**Rehearsal check.** Copilot reported semantic search. A direct Atlas search using Dolores’s full note returned the same ranking of Bernice Tolliver, Marlene Oduya, and Gerald Finch. On stage, say “Copilot found three callers describing a similar problem in their own words.” If you can inspect the Copilot request and it shows `$vectorSearch` on `calls_semantic`, you can also name Atlas Vector Search as the search method for that run.
+**Rehearsal check.** With the same prompt, Copilot reported semantic search in one run and ranking by symptom overlap in another. Both runs surfaced related calls. Say “Copilot found three callers describing a similar problem in their own words.” Credit Atlas Vector Search for the Copilot answer when the request shows `$vectorSearch` on `calls_semantic`.
+
+**If you want to show Vector Search itself**, keep a second Atlas tab ready. Open `leafy_healthcare.nurse_line_calls` in Data Explorer, paste the [similar-calls JSON pipeline](stage/dolores-similar-calls.pipeline.json) into **Aggregations → Text View**, and run it. Say “I’ll run the comparison directly in Atlas, using Dolores’s full note.” It returned Bernice Tolliver, Marlene Oduya, and Gerald Finch in rehearsal, with a similarity score for each call.
 
 ## 3. Who should we call first?
 
@@ -110,8 +112,25 @@ Show who will own the work. The care lead assigns an RN within one business day.
 
 The [stage prompts](stage/prompts.md#qa-prompts) have additional questions for after the story. If someone asks how the matching works, run `.venv/bin/python demos/leafy-healthcare/scripts/demo_queries.py --hood` to show the direct Atlas query.
 
+## Browser tabs for Prompt 1
+
+For one Atlas tab, open `leafy_healthcare.discharges` in Data Explorer. Choose **Aggregations → Text View**, paste the [Dolores evidence pipeline](stage/dolores-evidence.pipeline.json), and run it. Start with **nurse_line_calls**, then open **prescriptions** and **home_nursing_authorization**. The result also includes the discharge, follow-up, primary care physician, and emergency contact.
+
+For individual records, paste each filter into its collection in Data Explorer. Use the database name from your configuration if you overrode the default.
+
+| Collection | Filter | What to show |
+|---|---|---|
+| `discharges` | `{"discharge_id":"DC-2026-31877"}` | Expand `discharge_meds` and open the sacubitril/valsartan entry. The pharmacy note records the $47 copay and reversal. The same record shows the unbooked follow-up and unassigned care manager. |
+| `nurse_line_calls` | `{"call_id":"NL-2026-09001"}` | Open `summary` to show Dolores’s own words and `called_at` to show when she called. |
+| `prior_auths` | `{"auth_id":"PA-2026-88412"}` | Show `status`, `decision_due`, and `reviewer`. |
+| `members` | `{"member_id":"LH-0048213"}` | Open `pcp` and `emergency_contact` for the physician and Carmen’s callback details. |
+
+The GPT-6.2 Sol opener cited the **Transitions of Care Program Guide** in OneDrive and **two Teams posts**. Open the guide to section 3 for the callback and sections 2 and 5 for the home nursing timeline and escalation. In Teams, open Jasmine’s **“Dolores Reyes: daughter called”** post and use the citation next to the medication coordination action to open the second post. The opener also cited the American Heart Association for general symptom context. Use the plan guide to show where the two-call instruction comes from.
+
+For the pharmacy follow-up, stage the **Heart Failure Medication Program** at the $0 copay rule and Priya’s **“$0 copay for heart failure medicines after discharge”** post. Check the citations on each answer so you can say which sources Copilot used in that turn.
+
 ## Before and after the run
 
-- **Start fresh with the presenting account.** The December 9, 2026 rehearsal completed all five beats with 6.2 Sol. Run them in one conversation. Open the citations for the Atlas medication record, the OneDrive benefit, and Priya’s update before presenting.
+- **Start fresh with the presenting account.** The December 9, 2026 rehearsal completed all five beats with 6.2 Sol. Run them in one conversation. Check the opener’s Atlas records, OneDrive guide, and Teams citations before presenting.
 - **Prepare the live check.** Use the [setup and dry-run instructions](README.md#5-dry-run) to verify the data is dated today and reset Walter’s discharge before prompt 4a. Keep his record through prompt 5. Then run `.venv/bin/python demos/leafy-healthcare/scripts/live_insert.py --undo`.
 - **Keep a recording of your rehearsal** for a stalled response. All members, policies, and benefits in the scenario are fictional.

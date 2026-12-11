@@ -1,0 +1,41 @@
+[
+  {
+    "$vectorSearch": {
+      "index": "calls_semantic",
+      "path": "summary",
+      "query": {
+        "text": "Member says: \"I got home from Cedar Ridge four days ago. My ankles are so swollen I can't get my shoes on, and I've been sleeping in the recliner because I can't breathe when I lie down flat. The scale says I'm up five pounds since I got home. The pharmacy wanted forty-seven dollars for the new heart pill and I told them I'd come back for it.\" No chest pain. Speaking in full sentences. Advised to call her primary care doctor first thing in the morning, and to call 911 if her breathing gets worse or she has chest pain. Flagged for care management follow-up."
+      },
+      "numCandidates": 200,
+      "limit": 12
+    }
+  },
+  {
+    "$match": {
+      "call_id": { "$ne": "NL-2026-09001" },
+      "$expr": {
+        "$and": [
+          {
+            "$gte": [
+              "$called_at",
+              { "$dateSubtract": { "startDate": "$$NOW", "unit": "day", "amount": 30 } }
+            ]
+          },
+          { "$lte": ["$called_at", "$$NOW"] }
+        ]
+      }
+    }
+  },
+  { "$limit": 3 },
+  {
+    "$project": {
+      "_id": 0,
+      "call_id": 1,
+      "member_name": 1,
+      "called_at": 1,
+      "recent_discharge": 1,
+      "score": { "$meta": "vectorSearchScore" },
+      "summary": 1
+    }
+  }
+]

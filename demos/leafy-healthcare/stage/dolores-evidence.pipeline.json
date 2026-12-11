@@ -1,0 +1,92 @@
+[
+  {
+    "$match": {
+      "discharge_id": "DC-2026-31877"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "members",
+      "localField": "member_id",
+      "foreignField": "member_id",
+      "pipeline": [
+        {
+          "$project": {
+            "_id": 0,
+            "member_id": 1,
+            "name": 1,
+            "pcp": 1,
+            "emergency_contact": 1
+          }
+        }
+      ],
+      "as": "member_records"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "prior_auths",
+      "localField": "prior_auth_id",
+      "foreignField": "auth_id",
+      "pipeline": [
+        {
+          "$project": {
+            "_id": 0,
+            "auth_id": 1,
+            "service": 1,
+            "received": 1,
+            "urgency": 1,
+            "decision_due": 1,
+            "status": 1,
+            "reviewer": 1,
+            "requesting_provider": 1,
+            "clinical_summary": 1
+          }
+        }
+      ],
+      "as": "authorization_records"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "nurse_line_calls",
+      "localField": "discharge_id",
+      "foreignField": "discharge_id",
+      "pipeline": [
+        { "$sort": { "called_at": -1 } },
+        {
+          "$project": {
+            "_id": 0,
+            "call_id": 1,
+            "called_at": 1,
+            "nurse": 1,
+            "summary": 1,
+            "disposition": 1
+          }
+        }
+      ],
+      "as": "nurse_line_calls"
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "member": { "$ifNull": [{ "$first": "$member_records" }, null] },
+      "discharge": {
+        "id": "$discharge_id",
+        "hospital": "$hospital",
+        "date": "$discharged",
+        "diagnosis": "$primary_diagnosis.description",
+        "lace_score": "$lace.score",
+        "disposition": "$disposition",
+        "care_manager": "$care_manager"
+      },
+      "prescriptions": "$discharge_meds",
+      "follow_up": "$followup",
+      "home_nursing_authorization": {
+        "$ifNull": [{ "$first": "$authorization_records" }, null]
+      },
+      "nurse_line_calls": 1
+    }
+  }
+]

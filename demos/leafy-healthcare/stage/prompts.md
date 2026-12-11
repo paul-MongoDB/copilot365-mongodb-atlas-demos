@@ -8,16 +8,16 @@ Start a fresh Copilot chat with the model and account you rehearsed with. Run th
 I need to call Dolores Reyes’s daughter back. Four days after Dolores came home, the nurse still hasn’t visited. What did Dolores tell us when she called last night? Did she get all her prescriptions filled, and what’s holding up the nurse visit? Give me today’s priorities, who can help with each, and what you’re basing that on.
 ```
 
-**Expected answer.** The overnight call is the first thing to act on. Look for the following assignments. Copilot may group them differently.
+**Expected answer.** Lead with Carmen’s callback and the clinical escalation. Keep Carmen’s Teams report separate from Dolores’s own nurse-line record. Copilot may group the assignments differently.
 
 | Owner | Action today | Evidence to open |
 |---|---|---|
-| Team lead and assigned RN | Assign Dolores a care manager. The RN calls Dolores about her symptoms today and contacts her treating physician’s office. | Atlas discharge and nurse line call. OneDrive Transitions of Care Program Guide, sections 1 and 3. |
-| Priya Nair, pharmacist | Call the pharmacy with the override so it can reprocess the reversed $47 claim at the program’s $0 copay. | Atlas discharge medication record, OneDrive Heart Failure Medication Program, and Priya’s team post. |
-| Ben Okoro, utilization management RN | Escalate the missed deadline and review the home nursing request against MP-114. The record includes the physician order, homebound status, and skilled need. Ben documents the decision. | Atlas authorization PA-2026-88412, OneDrive MP-114, and Ben’s post about the queue. |
-| Jasmine Carter, care coordinator | Return Carmen’s call today and contact Riverbend about a cardiology appointment within seven days of discharge. | Carmen’s message relayed by Jasmine, Tom’s post about Riverbend, Atlas follow-up record, and program guide sections 2 and 4. |
+| Jasmine Carter and covering RN | Call Carmen back. Have an RN assess Dolores and contact the treating physician’s office today. | Jasmine’s Teams post, Atlas nurse-line and member records, and OneDrive Transitions of Care Program Guide section 3. |
+| Ben Okoro and care-management team lead | Escalate the overdue home nursing authorization and confirm the agency’s first visit once there’s a decision. The request is still pending and the physician order is attached. | Atlas authorization PA-2026-88412 and program guide sections 2 and 5. |
+| Jasmine Carter, care coordinator | Coordinate with the pharmacy and plan benefits team about the unfilled prescription. | Atlas discharge record showing two fills and the $47 reversal, plus the Teams and program guide citations in the medication row. |
+| Team lead and Jasmine Carter | Assign a named RN care manager and arrange an in-network follow-up within seven days of discharge. Dolores’s LACE score is 13. | Atlas discharge record and program guide sections 1 and 2. |
 
-**If this is your only prompt**, show the overnight call and its callback rule. Then trace the prescription from the $47 reversal to the $0 benefit to Priya’s offer to call the pharmacy. Open the evidence Copilot actually returned. If it cites the OneDrive channel export, identify it as a saved copy of the team’s posts.
+**If this is your only prompt**, show Carmen’s report, Dolores’s nurse-line record, and the guide’s callback rule. Then point to the $47 reversal and the overdue authorization. The GPT-6.2 Sol opener cited the program guide and two Teams posts. If you ask a pharmacy follow-up and it finds the $0 benefit and Priya’s offer to call the pharmacy, show those citations with that answer. If Copilot cites the OneDrive channel export, identify it as a saved copy of the team’s posts.
 
 ## 2. Who else should a nurse review?
 
@@ -35,7 +35,7 @@ Are there any other nurse-line calls in the past month that match Dolores’s? S
 | Marlene Oduya | “My legs feel like they're full of water and I get winded just walking to the mailbox.” | Yes |
 | Frank Delgado | “My shoes don't fit anymore, both feet.” | No |
 
-A nurse can open any of the matching records to review the call in context. In rehearsal, use the connector request to verify Atlas Vector Search for this response. Look for `$vectorSearch` on `calls_semantic`. Use the Atlas citations to check which records were returned.
+A nurse can open any of the matching records to review the call in context. Copilot also ranked by symptom overlap on a later run with this prompt. Check the connector request for `$vectorSearch` on `calls_semantic` before attributing the answer to Atlas Vector Search. To demonstrate the search directly, run the [similar-calls JSON pipeline](dolores-similar-calls.pipeline.json) on `leafy_healthcare.nurse_line_calls`.
 
 ## 3. Who should we call first?
 
