@@ -37,10 +37,16 @@ Run it from the repo root. The [script](receipts.py) returns JSON on success, a 
 mismatch, or a receipt-number conflict. In these examples, the lab sets `LAB_RUN_ID` from
 the UUID stored in the authenticated lab session.
 
+When the learner clicks **Receive shipment**, run the full insert command:
+
+```bash
+.venv/bin/python demos/leafy-tech/workshop/receipts.py receive --run-id "$LAB_RUN_ID"
+```
+
 | When | Command and behavior |
 |---|---|
 | Lab starts | Run `assign` once and persist the returned `run_id` and `receipt_number` with the session. If the lab already allocated a UUID for this attempt, pass it as `assign --run-id "$LAB_RUN_ID"`. Show the learner the receipt number. |
-| Learner clicks **Receive shipment** | Run `receive --run-id "$LAB_RUN_ID"`. The action writes one synthetic receipt for 180 laptops. A repeat click during the same attempt returns `already_received` and preserves the original timestamp and confirmation code. If the number belongs to another attempt, the action returns `receipt_number_unavailable` with exit status 1. Start a fresh attempt in that case. |
+| Learner clicks **Receive shipment** | Run the insert command above. It writes one synthetic receipt for 180 laptops. A repeat click during the same attempt returns `already_received` and preserves the original timestamp and confirmation code. If the number belongs to another attempt, the action returns `receipt_number_unavailable` with exit status 1. Start a fresh attempt in that case. |
 | Learner submits Copilot’s answer | Run `verify --run-id "$LAB_RUN_ID" --confirmation-code "$CODE" --received-at "$RECEIVED_AT"` in the protected execution context. It checks both values against the stored receipt and exits with status 1 on a mismatch. |
 | Lab ends or resets | Close the attempt to new receive clicks and let any active receive finish. Then run `cleanup --run-id "$LAB_RUN_ID"`. That deletes only its receipt. Allocate a new UUID for a new attempt. The TTL index also makes abandoned receipts eligible for deletion after 24 hours. |
 
