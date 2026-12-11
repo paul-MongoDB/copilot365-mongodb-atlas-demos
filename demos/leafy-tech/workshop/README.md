@@ -22,7 +22,7 @@ after the receipt, discuss projected availability for that learner’s quote.
    .venv/bin/python demos/leafy-tech/workshop/receipts.py setup
    ```
 
-3. In Scalable, run the receipt action server-side with credentials scoped to `lab_events`.
+3. Run the receipt action on the lab server with credentials scoped to `lab_events`.
    The receive action needs insert and read access there. Verification needs read access, and
    cleanup needs permission to delete a receipt. Keep the connection string in the protected
    lab environment. The learner’s Copilot connection can stay read-only.
@@ -34,12 +34,12 @@ other synthetic receipts. Use opaque attempt IDs and fictional shipment data thr
 
 Append each command below to `.venv/bin/python demos/leafy-tech/workshop/receipts.py`.
 Run it from the repo root. The [script](receipts.py) returns JSON on success, a verification
-mismatch, or a receipt-number conflict. In these examples, Scalable sets `LAB_RUN_ID` from
+mismatch, or a receipt-number conflict. In these examples, the lab sets `LAB_RUN_ID` from
 the UUID stored in the authenticated lab session.
 
 | When | Command and behavior |
 |---|---|
-| Lab starts | Run `assign` once and persist the returned `run_id` and `receipt_number` with the session. If Scalable already allocated a UUID for this attempt, pass it as `assign --run-id "$LAB_RUN_ID"`. Show the learner the receipt number. |
+| Lab starts | Run `assign` once and persist the returned `run_id` and `receipt_number` with the session. If the lab already allocated a UUID for this attempt, pass it as `assign --run-id "$LAB_RUN_ID"`. Show the learner the receipt number. |
 | Learner clicks **Receive shipment** | Run `receive --run-id "$LAB_RUN_ID"`. The action writes one synthetic receipt for 180 laptops. A repeat click during the same attempt returns `already_received` and preserves the original timestamp and confirmation code. If the number belongs to another attempt, the action returns `receipt_number_unavailable` with exit status 1. Start a fresh attempt in that case. |
 | Learner submits Copilot’s answer | Run `verify --run-id "$LAB_RUN_ID" --confirmation-code "$CODE" --received-at "$RECEIVED_AT"` in the protected execution context. It checks both values against the stored receipt and exits with status 1 on a mismatch. |
 | Lab ends or resets | Close the attempt to new receive clicks and let any active receive finish. Then run `cleanup --run-id "$LAB_RUN_ID"`. That deletes only its receipt. Allocate a new UUID for a new attempt. The TTL index also makes abandoned receipts eligible for deletion after 24 hours. |
