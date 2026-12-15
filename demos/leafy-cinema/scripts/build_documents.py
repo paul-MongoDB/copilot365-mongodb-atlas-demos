@@ -29,7 +29,7 @@ POSTS = [
      ["Song of the Sea (2014)", "'71 (2014)", "Murderball (2005)", "Leviathan (2014, the Russian drama)",
       "The Fog of War (2003)", "Wings of Desire (1987)"],
      ["The license budget for the whole series is $4,800. The guidelines and the rate card are in OneDrive. "
-      "I sign the contracts on Friday, so Paul, please check this before then."]),
+      "I sign the contracts on Friday. Can the programming lead check the lineup before then?"]),
     ("A customer is trying to remember a movie", "Dana Whitaker", "Box Office Lead", "Tue Oct 27",
      ["A customer at the box office tonight is desperate to find a movie she saw years ago. She cannot "
       "remember the title. This is how she described it: \"It is about angels who watch over a city and "

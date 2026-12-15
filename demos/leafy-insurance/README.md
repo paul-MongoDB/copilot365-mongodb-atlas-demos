@@ -86,13 +86,7 @@ same time as OneDrive.
    Each post has a subject and a message to paste. Post 2 also has a reply you post in its
    thread.
 
-The story's team lead is Paul, the presenter. If you present under another name, change
-`PRESENTER` near the top of `scripts/build_documents.py`, then rebuild the Teams posts and the
-fallback:
-
-```bash
-.venv/bin/python demos/leafy-insurance/scripts/build_documents.py
-```
+You play the Claims Team Lead. Use the role label included in the reply text for Post 2.
 
 ### 4. Dry run
 

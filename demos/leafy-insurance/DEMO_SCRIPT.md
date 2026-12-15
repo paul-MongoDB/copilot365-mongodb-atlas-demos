@@ -19,12 +19,12 @@ replacement for synced connectors or Copilot Studio.
 
 ## The story
 
-Paul manages a claims team at Leafy Insurance, a fictional home insurer. On Monday morning
-one of his team flags a $41,850 water damage claim from the Brennan family, who have two
-small kids and no kitchen. Paul has to settle it. The claim lives in **Atlas**. The
-inspector's findings live in **Teams**. The policy and claims rules live in **OneDrive**.
-While Paul decides it, Copilot uncovers a contractor that has told the same story on seven
-claims, and that Leafy Insurance has already paid $97,950.
+You're the claims team lead at Leafy Insurance, a fictional home insurer. On Monday morning,
+Maya flags a $41,850 water damage claim from the Brennan family, who have two small kids and
+no working kitchen. You have to settle it. The claim lives in **Atlas**. The inspector's
+findings live in **Teams**. The policy and claims rules live in **OneDrive**. As you review the
+claim, Copilot finds seven claims involving the same contractor with similar damage accounts
+and shows that Leafy Insurance has already paid the contractor $97,950.
 
 ## Timeline
 
@@ -65,8 +65,8 @@ runs. Don't drop a prompt.
 
 ## 0:00 Opening (45 seconds)
 
-If you use `stage/stopwatch.html`, show its opening screen. It lists the six steps Paul goes
-through today.
+If you use `stage/stopwatch.html`, show its opening screen. It lists the six steps the
+team lead goes through to settle a claim.
 
 Say: "This is how a manager works through one insurance claim today. Five apps, 45 minutes,
 and two days waiting on a report. The data that matters most, the claims themselves, sits in
@@ -78,7 +78,7 @@ use the clock, press **Space** in `stopwatch.html` now.)
 ## 0:45 Prompt 1: the claim and the team
 
 ```text
-Pull up claim CLM-2026-10482 and check what my team has said about it. Does anything not add up? Keep it under 100 words.
+Pull up claim CLM-2026-10482 and check my team’s notes. Give me the claim status and reserve in one sentence. Then use a few short bullets to compare the contractor’s estimate with the field adjuster’s repair breakdown. Show the gap in dollars and percent, and flag anything the team noted about the paperwork or the family’s situation.
 ```
 
 What comes back:
@@ -94,7 +94,7 @@ What comes back:
   "verified through the channel export, not live Teams". Say "the team's notes", and don't
   claim live Teams.
 
-The prompt asks for under 100 words, so the answer fits on screen.
+The one-sentence summary and short bullets help keep the answer on one screen.
 
 Say: "The database says one thing and the team says another. Before today, nobody put
 those side by side, because they live in different systems."
@@ -173,7 +173,7 @@ overnight copy. Copilot asked Atlas, and Atlas answered with what's true right n
 ## 6:45 Prompt 5: the decision
 
 ```text
-I need to settle the Brennan claim today. Using the claim and policy records, Jordan's findings, and our homeowners policy and claims handling guidelines: what do we pay, what do we deny and why, does it need a fraud investigation, and who approves it? Show the math in one table with Item, Amount, Decision and Source columns. Name the source as claim record, team notes, policy or guidelines. Leave out living expenses. Then answer the investigation and approver questions in two lines.
+What should we pay on the Brennan claim today, and what should we deny? Show the math, reasons, and sources in one table. Leave out living expenses. Then say in two short lines whether to refer it for fraud review and who approves payment.
 ```
 
 What comes back:
@@ -192,18 +192,15 @@ Copilot should also say:
   watch list, the estimate is 28.8% over guide, it's one of 8 DryPeak claims (counting the
   live one) with the same story, and the assignment of benefits was signed the night of the
   damage.
-- **Paul approves.** $18,800 is within Maya's authority, but claims sent to the special
+- **The Team Lead approves.** $18,800 is within Maya's authority, but claims sent to the special
   investigations unit need the team lead. Pay the undisputed amount now and don't hold it
   for the investigation.
 - **If it reads closely:** lower the $35,500 set aside for the claim, because the
   guidelines say to revise it once the field scope is written.
 
-The answer is one table with Item, Amount, Decision and Source columns, then two lines for
-the fraud investigation and the approver. Each source cell can name several systems (for
-example "claim record; team notes; guidelines"). Don't claim one system per row. Point at
-the Source column. Say: "Every number came from a different system: the database, a
-colleague's message, the policy, the guidelines. That's the 45 minutes from the opening, in
-one answer, with receipts."
+Point to the sources in the table. A row can draw on more than one source. Say: "Copilot
+used the claim records, the team's notes, the policy, and the guidelines to show what we
+owe and why."
 
 **Optional closer** (only if the clock shows under 8:30):
 
@@ -398,6 +395,5 @@ After the live insert, DryPeak shows 8 claims, a $38,456 average, +36.8% and 8 a
 
 The guidelines are in OneDrive, section 6: any two flags make a referral mandatory, every
 payment on a claim sent to the special investigations unit needs Team Lead approval, and
-the undisputed amount is paid within 5 business days. Copilot learns that Paul is the team
-lead from Maya's post, which escalates the claim to him, and from the channel export, which
-labels his reply "Paul (Team Lead)".
+the undisputed amount is paid within 5 business days. Maya's post escalates the claim to
+the Team Lead, and both Teams and the channel export identify the reply by that role.

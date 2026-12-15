@@ -31,7 +31,7 @@ years, minutes or dollar amounts. The expected answers in `DEMO_SCRIPT.md` depen
 > - The Fog of War (2003)
 > - Wings of Desire (1987)
 >
-> The license budget for the whole series is $4,800. The guidelines and the rate card are in OneDrive. I sign the contracts on Friday, so Paul, please check this before then.
+> The license budget for the whole series is $4,800. The guidelines and the rate card are in OneDrive. I sign the contracts on Friday. Can the programming lead check the lineup before then?
 
 ---
 

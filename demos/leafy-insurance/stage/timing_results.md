@@ -32,7 +32,7 @@ Three concerns:
 - RapidDry requests $41,850 versus $32,500 guide pricing; its immediate arrival and same-night AOB match the pattern flagged in the vendor-watch post. This warrants investigation, not a fraud conclusion. [MongoDB Atlas plus 1 more]
 - Paid remains $0; the export records your payment hold despite repeated calls and no working kitchen. [MongoDB Atlas plus 1 more]
 
-Source card: DFW Property Claims channel export, Paul Leury, modified October 01.
+Source card: DFW Property Claims channel export, modified October 01.
 
 ## Prompt 2 full answer
 

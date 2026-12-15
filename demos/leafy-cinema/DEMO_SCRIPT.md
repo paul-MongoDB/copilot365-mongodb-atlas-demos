@@ -23,9 +23,9 @@ Copilot picks the query at run time, so say what the question needs, not what yo
 
 ## The story
 
-Paul runs programming at Leafy Cinema, a fictional small-town theater. The General
+You run programming at Leafy Cinema, a fictional small-town theater. The General
 Manager, Helen, has drafted the six films for the winter "Hidden Gems" series and signs the
-license contracts on Friday. Paul has to check her list. The film catalog lives in
+license contracts on Friday. You have to check her list. The film catalog lives in
 **Atlas**. The team's chatter lives in **Teams**. The series rules, the license price list
 and last year's lineup live in **OneDrive**.
 

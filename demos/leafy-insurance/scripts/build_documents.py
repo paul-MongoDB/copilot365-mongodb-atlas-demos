@@ -28,7 +28,6 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "onedrive"
 FOOTER = "Leafy Insurance Company. Fictional document created for a product demonstration."
 TEAM, CHANNEL = "Leafy Insurance (DEMO)", "DFW Property Claims"
-PRESENTER = "Paul"  # the Team Lead in the story; change it if you present under another name
 
 # (subject, sender, role, date, paragraphs, reply from the presenter or None).
 # A paragraph with "\n- " lines is an intro line followed by bullets.
@@ -49,7 +48,7 @@ POSTS = [
       "and moisture map are in the claim file."],
      None),
     ("CLM-2026-10482 Brennan: needs your review", "Maya Chen", "Desk Adjuster", "Wed Oct 28",
-     [f"{PRESENTER}, the Brennan claim (CLM-2026-10482) needs you. DryPeak's number is $41,850, which is over my $25k "
+     ["I need the Team Lead to review the Brennan claim (CLM-2026-10482). DryPeak's number is $41,850, which is over my $25k "
       "authority, and I'm not comfortable paying it anyway. Rachel Brennan has called three times this week. They "
       "have two kids under five and haven't had a working kitchen since Sunday Oct 18. Can you review it and sign "
       "off on Monday?"],
@@ -463,7 +462,7 @@ def channel_export() -> Path:
                 else:
                     doc.add_paragraph(ln)
         if reply:
-            doc.add_paragraph(f"Reply from {PRESENTER} (Team Lead), {date}:").runs[0].italic = True
+            doc.add_paragraph(f"Reply from the Team Lead, {date}:").runs[0].italic = True
             doc.add_paragraph(reply)
     out = ROOT / "fallback" / f"{CHANNEL} channel export.docx"
     out.parent.mkdir(exist_ok=True)
@@ -478,14 +477,15 @@ def teams_sheet() -> None:
         "For each post below, start a new post, paste the subject into the subject box, and paste the",
         "message into the message box. Change nothing. Post them in this order, at least two days before",
         "you present, so Copilot can find them. Post 2 also has a reply: once Post 2 is up, reply to it in",
-        "the same thread with the reply text, as yourself. Post 5 is background noise and is optional.",
+        "the same thread with the reply text. Post 5 is background noise and is optional.",
         f"Upload `fallback/{CHANNEL} channel export.docx` to the **Leafy Insurance Demo** folder in",
         "OneDrive at the same time, in case Teams has not indexed the posts by demo day.", "", "---", ""]
     for i, (subject, sender, role, date, paras, reply) in enumerate(POSTS, 1):
         lines += [f"## Post {i}", "", "**Subject:**", "", "```", subject, "```", "", "**Message:**", "", "```",
                   f"Posting for {sender}, {role}, {date}:", "", "\n\n".join(paras), "```", ""]
         if reply:
-            lines += ["**Reply (post it in the same thread, as yourself):**", "", "```", reply, "```", ""]
+            lines += ["**Reply (post it in the same thread):**", "", "```",
+                      "Posting for the Team Lead:", "", reply, "```", ""]
         lines += ["---", ""]
     (ROOT / "teams" / "TEAMS_MESSAGES.md").write_text("\n".join(lines))
 

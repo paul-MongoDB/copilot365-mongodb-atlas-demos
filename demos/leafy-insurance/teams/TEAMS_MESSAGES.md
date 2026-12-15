@@ -4,7 +4,7 @@ Create a team called **Leafy Insurance (DEMO)** with a standard channel called *
 For each post below, start a new post, paste the subject into the subject box, and paste the
 message into the message box. Change nothing. Post them in this order, at least two days before
 you present, so Copilot can find them. Post 2 also has a reply: once Post 2 is up, reply to it in
-the same thread with the reply text, as yourself. Post 5 is background noise and is optional.
+the same thread with the reply text. Post 5 is background noise and is optional.
 Upload `fallback/DFW Property Claims channel export.docx` to the **Leafy Insurance Demo** folder in
 OneDrive at the same time, in case Teams has not indexed the posts by demo day.
 
@@ -52,12 +52,14 @@ CLM-2026-10482 Brennan: needs your review
 ```
 Posting for Maya Chen, Desk Adjuster, Wed Oct 28:
 
-Paul, the Brennan claim (CLM-2026-10482) needs you. DryPeak's number is $41,850, which is over my $25k authority, and I'm not comfortable paying it anyway. Rachel Brennan has called three times this week. They have two kids under five and haven't had a working kitchen since Sunday Oct 18. Can you review it and sign off on Monday?
+I need the Team Lead to review the Brennan claim (CLM-2026-10482). DryPeak's number is $41,850, which is over my $25k authority, and I'm not comfortable paying it anyway. Rachel Brennan has called three times this week. They have two kids under five and haven't had a working kitchen since Sunday Oct 18. Can you review it and sign off on Monday?
 ```
 
-**Reply (post it in the same thread, as yourself):**
+**Reply (post it in the same thread):**
 
 ```
+Posting for the Team Lead:
+
 Yes, first thing Monday. Hold any payment until then.
 ```
 

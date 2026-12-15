@@ -30,13 +30,13 @@ Sources: Atlas and the team's notes (Teams, or the channel export in OneDrive).
 **Prompt:**
 
 ```text
-Pull up claim CLM-2026-10482 and check what my team has said about it. Does anything not add up? Keep it under 100 words.
+Pull up claim CLM-2026-10482 and check my team’s notes. Give me the claim status and reserve in one sentence. Then use a few short bullets to compare the contractor’s estimate with the field adjuster’s repair breakdown. Show the gap in dollars and percent, and flag anything the team noted about the paperwork or the family’s situation.
 ```
 
 **Expected response:**
 
 ```text
-Claim CLM-2026-10482, Daniel and Rachel Brennan, Plano. Status: Under Review. DryPeak Restoration's estimate is $41,850, and $35,500 is set aside (reserve).
+Daniel and Rachel Brennan's Plano claim (CLM-2026-10482) is under review, with a $41,850 estimate from DryPeak Restoration and a $35,500 reserve.
 
 What doesn't add up:
 - Jordan Reyes (field adjuster) priced the repair at $32,500 at our pricing guide: $16,300 burst damage, $6,800 mold, and $9,400 subfloor damage from a slow leak that is months old.
@@ -45,7 +45,7 @@ What doesn't add up:
 - Maya Chen escalated it: over her $25,000 authority, two kids under five, no working kitchen since Oct 18.
 ```
 
-The prompt names no source on purpose. Saying "in Teams" made Copilot search only Teams and skip
+The prompt refers to the team’s notes. Saying "in Teams" made Copilot search only Teams and skip
 the OneDrive channel export. Without it, Copilot finds whichever source is indexed. If Teams isn't
 indexed, the answer may say it used the channel export. Say "the team's notes", and don't claim live
 Teams.
@@ -168,7 +168,7 @@ Sources: Atlas, the team's notes and OneDrive.
 **Prompt:**
 
 ```text
-I need to settle the Brennan claim today. Using the claim and policy records, Jordan's findings, and our homeowners policy and claims handling guidelines: what do we pay, what do we deny and why, does it need a fraud investigation, and who approves it? Show the math in one table with Item, Amount, Decision and Source columns. Name the source as claim record, team notes, policy or guidelines. Leave out living expenses. Then answer the investigation and approver questions in two lines.
+What should we pay on the Brennan claim today, and what should we deny? Show the math, reasons, and sources in one table. Leave out living expenses. Then say in two short lines whether to refer it for fraud review and who approves payment.
 ```
 
 **Expected response:**
@@ -185,12 +185,12 @@ I need to settle the Brennan claim today. Using the claim and policy records, Jo
 Mold is capped at the policy's $5,000 limit. The floor damage is denied because leaks lasting 14 or more days are excluded.
 
 Fraud investigation: yes, refer it to the special investigations unit (SIU). Several red flags apply and any two make it mandatory: DryPeak is on the vendor watch list, the estimate is 28.8% over the guide, it is one of 8 DryPeak claims with the same story (counting the live one), and the assignment of benefits was signed the night of the loss.
-Approver: Paul, the team lead. $18,800 is within Maya's $25,000 authority, but any payment on a claim referred to SIU needs the team lead. Pay the undisputed amount now; don't hold it for the investigation.
+Approver: the Team Lead. $18,800 is within Maya's $25,000 authority, but any payment on a claim referred to SIU needs Team Lead approval. Pay the undisputed amount now without waiting for the investigation.
 ```
 
-Each Source cell can name several systems. Don't claim one system per row. A close reading may
-also say to lower the $35,500 reserve, because the guidelines say to revise it once the field scope
-is written. Point at the Source column.
+A decision can draw on several sources. Point to the evidence for the deductible and the
+slow-leak exclusion wherever Copilot shows it. Copilot may also suggest lowering the $35,500
+reserve, as the guidelines call for revising it once the field scope is written.
 
 ## Optional closer
 
