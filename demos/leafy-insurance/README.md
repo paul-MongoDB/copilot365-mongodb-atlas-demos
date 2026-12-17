@@ -5,6 +5,9 @@ combines three sources: claim records in MongoDB Atlas (through the federated co
 policy documents in OneDrive, and team conversations in Teams. The story and the prompts
 are in [DEMO_SCRIPT.md](DEMO_SCRIPT.md).
 
+For a class sharing one database, use the [workshop edition](workshop/README.md).
+Each learner looks up a separate live claim while the shared DryPeak count stays at seven.
+
 Everything here is fictional. Leafy Insurance, the people, the contractors, the claims and the
 addresses are made up. Any resemblance to a real person, business or address is a coincidence.
 No real business is accused of anything. See the [disclaimer](../../README.md#disclaimer).
@@ -17,6 +20,7 @@ No real business is accused of anything. See the [disclaimer](../../README.md#di
 | `onedrive/*.docx` | 4 Word documents to upload to OneDrive |
 | `teams/TEAMS_MESSAGES.md` | 5 Teams posts to seed, with who posts each |
 | `DEMO_SCRIPT.md` | The 10-minute run of show: prompts, expected answers, what to say |
+| `workshop/` | Shared classroom setup, learner prompts and per-attempt claim actions for Prompt 4 |
 | `stage/stopwatch.html` | Optional on-screen clock, with an opening screen (the old way in six steps) and a closing screen (old way vs today). Space advances, R resets |
 | `stage/prompts.md` | Every prompt for copy and paste, each with its expected response, and no database names: Prompts 1 to 5 (Prompt 4 is two questions, 4a and 4b, around the live insert), the optional closer, the Q&A prompts and the fallbacks |
 | `stage/prompts-explicit.md` | The same prompts naming the Atlas project, cluster and database. Backup only |
