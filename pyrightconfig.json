@@ -1,0 +1,8 @@
+{
+  "executionEnvironments": [
+    {
+      "root": "demos/leafy-insurance/workshop",
+      "extraPaths": ["demos/leafy-insurance/scripts"]
+    }
+  ]
+}
